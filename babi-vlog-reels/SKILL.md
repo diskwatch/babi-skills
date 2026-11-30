@@ -78,6 +78,13 @@ Babi's "Nov 22 Tony Pulled through fun edit V1" (52.3 s, Burna Boy "Bigger") did
 - **Babi's review (2026-11-24): "they're in", one fix he made by hand:**
   - **He deleted a tiny clip** in several versions: a 0.1 s IMG_1060 piece I copied from his V1, where it sat inside a compound clip trimmed to 0.1 s. When flattening his compound clips, keep only what's visibly on screen and drop any leftover under ~0.25 s. The builder now stops with an error on any clip shorter than 0.26 s.
 
+## Unscripted talk-to-camera vlog with B-roll (Nov 30 "No More Run", Babi's notes on V2)
+- **Unscripted = B-roll at random, not on the words.** Scripted/storytelling reels get B-roll that matches what's said; for an unscripted vlog Babi wants it to look like he dropped B-roll in himself in Edits: ~1 s shots in loose bursts (3 shots, face, 2 shots, face...), placed off the word timings. Word-matched B-roll ("long runs" -> a long-run shot) read as too polished.
+- **B-roll = him running alone**, day or night (selfie run clips, wide shots of him on the track); a couple of run-club shots are OK. Never gym clips or the promo-with-a-mic clip.
+- **Proof screenshots at the start** (Strava list): flip through all of them in date order, **stacked on top of each other to the side** (small cards ~440 px, cascading), and **gone by ~4 s**. Big cards over his face for 7 s were "covering my face for way too long". Then ~2 s of face before the first B-roll.
+- **Captions: the yellow-highlight karaoke style** (white, active word yellow) for this kind of vlog, not one-word caps. Check every caption against the audio; whisper misheard "fast runs, slow" as "faster on slow".
+- "Keep it as is" means the full clip, every frame: Field Producer's `uncut: true` keeps each line's exact in/out (the builder otherwise trims silence at every split point).
+
 ## Captions
 - **Ask** each time unless the user already said. For example, the cake surprise was "no captions".
 - **Vlog captions in Final Cut (Day 17 run, 2026-11-16):** the storytelling caption look (Basic Title, Helvetica Neue Bold, white, soft shadow, lowercase, no punctuation) but **one word per title**, "pretty small" = size 40, **every title the same size**, a little below the middle (Position `0 -165`, ≈ y 1235). Time them from the cut's own audio. Builder: `scripts/build_day17_example.py` (from-scratch FCPXML, mixed-fps iPhone clips, 30 fps Rec. 709 project). Babi kept them unchanged in his finish.
@@ -127,6 +134,7 @@ This lives in the same skills repo as the others (see babi-storytelling's "Updat
 3. Commit and push.
 
 ## Changelog
+- 2026-11-30: unscripted vlog rules from Babi's No More Run V2 notes (random B-roll of him running alone, stacked proof screenshots gone by 4 s, karaoke captions, uncut).
 - 2026-11-24: Babi's review of the Tony variants: no clips under 0.26 s (leftovers from flattened compound clips); builder asserts it.
 - 2026-11-24: beat-matched trial-reel variants from Babi's Nov 22 Tony V1 (ideal-clock beat snapping, his ducking moves, loudness-matched second song, caption word rule); build_tony_variants.py.
 - 2026-11-17: Babi's finish of the Day 17 run: RMS-check every edge (clip-start dead air, clipped word ends, lead-in "Yeah"), drop leftover fragments of replaced takes, no through-edits, 0.5 s tail at the end, captions approved.
