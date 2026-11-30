@@ -1,0 +1,114 @@
+{
+ "Laurier Moment 100 Dollar Teacher V2": {
+  "header": "$100 a month changed the way\nI think about money",
+  "dx": 0,
+  "dy": -9,
+  "end_frames": 9,
+  "fade": false,
+  "song": null
+ },
+ "Laurier Moment AI Line in the Sand V2": {
+  "header": "we lost 1/3 of our\ncompany because of AI",
+  "dx": 3,
+  "dy": 8,
+  "end_frames": 6,
+  "fade": true,
+  "song": null
+ },
+ "Laurier Moment Balloon Animals V2": {
+  "header": "when someone asks me\nwho my company serves...",
+  "dx": 0,
+  "dy": 10,
+  "end_frames": 12,
+  "fade": false,
+  "song": null
+ },
+ "Laurier Moment Be Patient V2": {
+  "header": "Laurier student asks alumni:\n\"What would you tell\nyour 21-year-old self?\"",
+  "dx": -3,
+  "dy": -8,
+  "end_frames": 6,
+  "fade": false,
+  "song": null
+ },
+ "Laurier Moment Gemini Jeffrey V2": {
+  "header": "My son caught his\nteacher using AI 😭😭",
+  "dx": 0,
+  "dy": 9,
+  "end_frames": 10,
+  "fade": false,
+  "song": null
+ },
+ "Laurier Moment Money Guilt V2": {
+  "header": "why I got stuck at $400K a year",
+  "dx": 3,
+  "dy": -10,
+  "end_frames": 10,
+  "fade": false,
+  "song": null
+ },
+ "Laurier Moment Replacing Mike V2": {
+  "header": "What's been your biggest\nbusiness \"failure\"?",
+  "dx": 0,
+  "dy": 8,
+  "end_frames": 12,
+  "fade": false,
+  "song": null
+ },
+ "Laurier Moment Soccer Walk-On V2": {
+  "header": null,
+  "dx": -3,
+  "dy": 10,
+  "end_frames": 4,
+  "fade": false,
+  "song": null
+ },
+ "Laurier Story Bookstore Amy V2": {
+  "header": "How I found my wife",
+  "dx": 0,
+  "dy": -8,
+  "end_frames": 8,
+  "fade": false,
+  "song": {
+   "path": "/Volumes/4TBSSD_4/Babi NR Content/Songs/STORYTELLING/INSTRUMENTAL _ Pluto Projector - Rex Orange County 4.mp3",
+   "start": 12,
+   "db": -13
+  }
+ },
+ "Laurier Story Calculus Professor V2": {
+  "header": "POV: you're back at Laurier\nand the flashbacks hit",
+  "dx": 3,
+  "dy": 9,
+  "end_frames": -4,
+  "fade": false,
+  "song": {
+   "path": "/Volumes/4TBSSD_4/Babi NR Content/Songs/STORYTELLING/Jack Style/Booker T. & The MG's - Green Onions (Official Audio) 4.mp3",
+   "start": 0.3,
+   "db": -15
+  }
+ },
+ "Laurier Video 1 Big Mistake V2": {
+  "header": "when your old university\nasks you back to speak",
+  "dx": -3,
+  "dy": -9,
+  "end_frames": 12,
+  "fade": false,
+  "song": {
+   "path": "/Volumes/4TBSSD_4/Babi NR Content/Songs/STORYTELLING/Jack Style/In Motion (HD) - From the Soundtrack to _The Social Network_ 4.mp3",
+   "start": 0,
+   "db": -19
+  }
+ },
+ "Laurier Video 2 Momentum V2": {
+  "header": "one video got me invited\nback to my university",
+  "dx": 0,
+  "dy": 10,
+  "end_frames": 10,
+  "fade": false,
+  "song": {
+   "path": "/Volumes/4TBSSD_4/Babi NR Content/Songs/STORYTELLING/Jack Style/Timeless (Instrumental) - The Weeknd (youtube).mp3",
+   "start": 24,
+   "db": -20
+  }
+ }
+}
