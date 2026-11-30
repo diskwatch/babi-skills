@@ -43,7 +43,9 @@ Measured from Babi's re-edits of 12 Laurier reels: 38 edge changes, captions, he
    - The music clip runs to the last frame of the sequence; the builder extends it and warns if the song is too short.
 6. **Photo pops:**
    - Real photos of the people beat logo cards. He deleted the Laurier and Golden Hawks cards placed under the captions (y ≈ 1530) in 3 reels.
-   - On seated shots, a white rounded card in the middle (y ≈ 990, ≤ 470 px tall). On standing shots, above the head (y ≈ 440, ≤ 380 px tall).
+   - **Plain photos: square corners, no white border or card, no animation** (Babi, 2026-11-30 Charleston story: "pictures, square, not rounded edges, without that white outline"; same as Stu Queens Recap 1).
+   - On seated shots, centred under the face, a little big: ≈ 600-640 px wide landscape or ≈ 420-480 px squares, centre y ≈ 1280 (top edge below the chin). Captions drop under the photo while it's up (Field Producer `cap_ty_pop` −7 → y ≈ 1575). On standing shots, above the head (y ≈ 440, ≤ 380 px tall).
+   - A run of people (e.g. event attendees) = one photo per pop stacked in the same spot under the face with small offsets, a quiet pop each, gone by the end of the line. Not a full-screen grid over the face.
    - A quiet pop at **−16 dB** with each one.
    - A different photo for each pop in a reel.
    - Photos go on their own lane: max(existing lanes) + 2. A header on the same lane hid them.

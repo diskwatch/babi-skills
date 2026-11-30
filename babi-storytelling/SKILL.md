@@ -49,6 +49,14 @@ When a cut is done, compare it against this checklist. Is the B-roll on-topic an
 14. **"Update that project" means replace it in place.** Export it first as a backup to the SSD XML folder, then import with the same project name and choose **Replace**.
 
 ## Rules from past rounds (details and examples in LESSONS.md)
+- **Charleston story, 2026-11-30 (Babi's notes on V1):**
+  - **Producer-read lines:** Babi often says the line first behind the camera. His voice is ≈ −33 dB on Stu's lav vs Stu's −20 to −26 dB: measure the RMS of every chosen take and drop any part that's his (V1 used Babi saying "has been like over the moon").
+  - **B-roll edges:** a shot starts and ends exactly on a talking-head cut (in sync) or ≥ 0.8 s away from it, never just after Stu's clip starts or just before it ends.
+  - **More B-roll, not only on the key word:** it can start at the line's start and run on; aim for ≈ 40-45 % coverage on a recap story.
+  - **No B-roll on the personal close** ("it's so important to surround yourself with people who get you" + the sign-off): Stu stays on screen.
+  - **Tight joins:** go to the next line as soon as he finishes (joins ≤ 0.3 s); use exact edges where the builder's onset search grabs a leftover word.
+  - **Night-before / prep beats:** `Nov 6 QSELF/Stew Vids/IMG_7064 2.MOV` (Stu in bed on his laptop, @9.3) and `IMG_7065 2.MOV` (keynote slides on the laptop).
+  - Song: the piano cover of Every Living Breathing Moment (from 7.2 s, −16 dB) over In Motion.
 Each rule came from a correction Babi made. The dated sections in `LESSONS.md` have the measured numbers, clips and builders. Read the matching one before building that kind of reel: Nov 16 talks, Give Oakville, Q&A hypotheticals, Immersion Day story, raw-retake stories, compound-clip captions, charity promo overlays, Laurier.
 - **B-roll timing:**
   - A burst starts ≈ 2 frames before the key word.
