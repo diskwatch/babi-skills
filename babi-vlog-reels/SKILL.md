@@ -85,6 +85,12 @@ Babi's "Nov 22 Tony Pulled through fun edit V1" (52.3 s, Burna Boy "Bigger") did
 - **Captions: the yellow-highlight karaoke style** (white, active word yellow) for this kind of vlog, not one-word caps. Check every caption against the audio; whisper misheard "fast runs, slow" as "faster on slow".
 - "Keep it as is" means the full clip, every frame: Field Producer's `uncut: true` keeps each line's exact in/out (the builder otherwise trims silence at every split point).
 
+## Walk-and-talk vlog leading up to a meetup (Dec 2 Chad intro, Babi's phone notes on V2)
+- **No B-roll laid over the talking clips** ("no clips over other clips"). The walking/arrival footage plays as its own clips in order instead.
+- **Keep the in-between moments as real clips**: the wrong-elevator bits (a quiet "whew, that was a hot one", a service elevator with a cart, "now we're going to the right elevator") are the story, not retakes to drop.
+- **Last-take rule has an exception:** the intro said three times (street IMG_2319, street 2322, elevator 2324) -> Babi chose the EARLIER street take. Prefer the take whose location fits the story order (street before the building), not just the last one.
+- Quiet off-mic lines get no whisper words on the cut: set `caption_text: true` and the line's reviewed `text` so they still get captions.
+
 ## Captions
 - **Ask** each time unless the user already said. For example, the cake surprise was "no captions".
 - **Vlog captions in Final Cut (Day 17 run, 2026-11-16):** the storytelling caption look (Basic Title, Helvetica Neue Bold, white, soft shadow, lowercase, no punctuation) but **one word per title**, "pretty small" = size 40, **every title the same size**, a little below the middle (Position `0 -165`, ≈ y 1235). Time them from the cut's own audio. Builder: `scripts/build_day17_example.py` (from-scratch FCPXML, mixed-fps iPhone clips, 30 fps Rec. 709 project). Babi kept them unchanged in his finish.
@@ -134,6 +140,7 @@ This lives in the same skills repo as the others (see babi-storytelling's "Updat
 3. Commit and push.
 
 ## Changelog
+- 2026-12-02: Chad intro notes: no B-roll over talking clips, keep wrong-elevator moments, earlier take when its location fits the story order, caption_text for off-mic lines.
 - 2026-11-30: unscripted vlog rules from Babi's No More Run V2 notes (random B-roll of him running alone, stacked proof screenshots gone by 4 s, karaoke captions, uncut).
 - 2026-11-24: Babi's review of the Tony variants: no clips under 0.26 s (leftovers from flattened compound clips); builder asserts it.
 - 2026-11-24: beat-matched trial-reel variants from Babi's Nov 22 Tony V1 (ideal-clock beat snapping, his ducking moves, loudness-matched second song, caption word rule); build_tony_variants.py.
