@@ -16,6 +16,30 @@ Path shorthand: `B` = `/Volumes/4TBSSD_4/Babi NR Content`, `O` = `B/Media/OFFICE
 | Stu + Rick laughing at a desk | `O/November 18th Immersion Day/IMG_0757.MOV` | 9.0 | Laurier round 3 (AI Line), not yet reviewed |
 | Photos of Stu (grad 2002, soccer clipping, Kenya, president, family, Sam, 29029, young Stu + Amy) | `B/Photos/Stu McLaren/` (README says when to use each) | stills | Grad + family photos praised; one photo per pop |
 
+## 0b. Added from Babi's own Airport Story (Dec 1 YYZ CHS, his V5 edit, 2026-12-01)
+`Y` = `B/Media/TRAVEL/Dec 1 YYZ CHS/B-Roll` (copies; originals in `O/...` and on Babi's 2TB `Babiontherun/...`). For Babi's own stories (his job, his journey).
+| What it shows | Path | In-point(s) s | Babi's verdict |
+|---|---|---|---|
+| Babi with the mic rig in the office (selfie) | `Y/Office/IMG_0157.MOV` (orig `O/Nov 13 Day at NR`) | 2.0 | Kept, bridging into "how I got this job" |
+| Babi filming Stu in the studio (phone in frame) | `Y/Office/IMG_6709.MOV` (orig `O/Oct 16 First Day in the Office`) | 1.5 | Kept, "how I got this job" |
+| Babi editing at the monitors (from behind) | `Y/Office/IMG_6960 3.MOV`, `IMG_6961 3.MOV` (orig `O/Oct 19 Day at NR`) | 13.5; 20.0 | Kept ("how I got this job", "learned more") |
+| Babi at his laptop, green wall | `Y/Office/IMG_6965 3.MOV` (orig `O/Oct 19 Day at NR`) | 17.5 | Kept, "learned more" |
+| Coworkers laughing; Babi + coworker laughing; Babi smiling | `Y/Office/IMG_6744.MOV`, `IMG_6743.MOV`, `IMG_6721.MOV` (orig `O/Oct 16 ...`) | 4.5; 3.8; 5.2 | Kept, "traditional job? Hell no" |
+| BC shocked face (stripy jumper) | `Y/From 2TB/IMG_2237.MOV` (2TB `S26/Media/Vlogs/BC/Best Moments Vids`) | 2.6 | Kept, "being weird" |
+| Night laugh, BC | `Y/From 2TB/IMG_1664.MOV` (same folder) | 5.5 | Kept, weird montage |
+| Trail run, BC | `Y/From 2TB/IMG_2613.MOV` (same folder) | 4.7 | Kept (montage, "it all points somewhere") |
+| Laughing on a trail run, Camp T | `Y/From 2TB/IMG_9417.MOV` (2TB `S26/Media/CAMP T/Backpacking b-roll`) | 7.2 (6.2 = sky) | Kept, montage |
+| Cliff fist-pump over the ocean, BC | `Y/From 2TB/IMG_2610.MOV` (BC Best Moments) | 3.2 | Kept, montage |
+| Cave crawl, Camp T | `Y/From 2TB/IMG_9368.MOV` (Camp T Backpacking b-roll) | 8.0 | Kept, "uncomfortable situations" |
+| Run at dusk | `Y/From 2TB/IMG_2607.MOV` (BC Best Moments) | 12.5 | Kept, "it all points somewhere" |
+| Beach sunset; mountain road; lake drive; lake reflection | `Y/From 2TB/IMG_0576 2.MOV`, `IMG_1482.mov`, `IMG_9488.MOV`, `IMG_9598.MOV` | 7.0; 8.5; 2.0; 6.7 | Kept, "sense of insecurity" (quiet, reflective) |
+| Laughing on a run; BC laugh; lake | `Y/From 2TB/IMG_9425.MOV`, `IMG_1906.MOV`, `IMG_1257 2.MOV` | 6.5; 11.0; 13.5 | Kept, "keep trying new stuff" |
+| Laurier convocation stage; Babi with his diploma | `Y/From 2TB/IMG_3132.MOV`, `IMG_6471.MOV` (2TB `Fall26/Media/Vlogs/Oct 14 Grad`) | 13.8, 15.9; 20.1 | Kept on "finished at Laurier". DELETED on "university career" (twice) |
+| Brantford office, Laurier hoodie | `Y/From 2TB/IMG_1453.MOV` (2TB `Fall26/.../Nov 25 Brantford Run`) | 18.7, 38.0 | Kept, "company in Brantford" |
+| Golden Run crowd hyping | `Y/From 2TB/IMG_4593.MOV` (2TB `Fall26/.../Oct 8 Golden Run Group`) | 9.1, 12.2 | Kept, "being yourself online" |
+| Stu's phone: Babi at the airport table | `B/Media/TRAVEL/Dec 1 YYZ CHS/B-Roll/IMG_7809.MOV` | 13.2 | Kept as a spine cutaway on the boss line |
+| DELETED by Babi | Starbucks vlog-to-camera IMG_8259, lake plunge IMG_9727, cafe IMG_9757, hug IMG_4583, hard hat IMG_1125, yellow dance IMG_1159 2, camera monitors IMG_6724, studio wide IMG_6707, writing IMG_6737 | | Talking selfies over talking, and anything on his close |
+
 ## How approval is tiered in this file
 
 | Tier | Meaning | Where it appears |

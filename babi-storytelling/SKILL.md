@@ -57,6 +57,11 @@ When a cut is done, compare it against this checklist. Is the B-roll on-topic an
   - **Tight joins:** go to the next line as soon as he finishes (joins ≤ 0.3 s); use exact edges where the builder's onset search grabs a leftover word.
   - **Night-before / prep beats:** `Nov 6 QSELF/Stew Vids/IMG_7064 2.MOV` (Stu in bed on his laptop, @9.3) and `IMG_7065 2.MOV` (keynote slides on the laptop).
   - Song: the piano cover of Every Living Breathing Moment (from 7.2 s, −16 dB) over In Motion.
+- **Babi's own story (Airport Story, 2026-12-01; details in LESSONS.md):**
+  - When he asks for "more B-roll", stack options on HIS export: lane 1 pick, lanes 2-4 disabled alternates. He picks.
+  - His job / "how I got this job" -> office BTS of himself filming, editing, with the mic rig (`O/Oct 16 First Day in the Office/IMG_6709`, `O/Oct 19 Day at NR/IMG_6960 3`, `O/Nov 13 Day at NR/IMG_0157`). The "never Babi at a desk" rule is for Stu's stories.
+  - "Being weird / uncomfortable" -> one fast montage of different past trips and runs (0.8-1 s each) running across lines.
+  - No talking-selfie B-roll over a talking head; no convocation on "university"; his close stays on his face.
 Each rule came from a correction Babi made. The dated sections in `LESSONS.md` have the measured numbers, clips and builders. Read the matching one before building that kind of reel: Nov 16 talks, Give Oakville, Q&A hypotheticals, Immersion Day story, raw-retake stories, compound-clip captions, charity promo overlays, Laurier.
 - **B-roll timing:**
   - A burst starts ≈ 2 frames before the key word.
@@ -231,6 +236,7 @@ Babi asked for this on reels where the speaker walks and talks to camera (Laurie
 - **Waiting on Babi's verdict;** record what he keeps or changes here.
 
 ## Changelog
+- 2026-12-01 v1.5: Babi's own story (Airport Story desk rounds): stacked B-roll options, office BTS of himself, weird montage, close on face.
 - 2026-11-27 v1.4: walk-and-talk reference-reel captions (trial), Laurier round-2 notes (pop −16 dB, song to the end, photo lane, no repeated photos, office B-roll on panel moments, Vine boom).
 - 2026-11-23 v1.3: charity promo overlays (cards above the head, Commons photos, caption diff, export/replace flow).
 - 2026-11-22 v1.2: compound-clip (ref-clip) caption bug, per-piece second transcription pass, verify-import rule (Nov 22 Tony).

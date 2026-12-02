@@ -111,7 +111,23 @@ Babi's own 40 s promo (4 clips, one-word captions, 3 B-roll inserts) got logo/ph
 - **Praised:** the Big Mistake office B-roll around 32 s (Stu at his studio desk IMG_9869, then at the whiteboard IMG_9905), and the Gemini family photo. Office B-roll is wanted on panel moments too (AI Line: boardroom whiteboard IMG_0763/0779, Rick texting the AI IMG_0806, the team at a dev screen IMG_9890, a walker leaving IMG_9892 on "decided to leave", Stu + Rick laughing IMG_0757).
 - **SFX on gestures:** a Vine boom (`Songs/new/Dramatic Vine_Instagram Boom…mp3`, onset 0.20 s, −8 dB) when Stu grabs Amy's butt in the walk-away shot.
 
+## Babi's own story at the desk (Airport Story V4 -> V5, 2026-12-01)
+Babi to camera at Pearson ("a year ago I had no idea... being yourself online got me this job"). He edited on the M3 between rounds; diffs of his exports (`Media/TRAVEL/Dec 1 YYZ CHS/XML/Babi edits/`).
+- **Round 1 (V4, Claude's 2TB B-roll):** he deleted the Starbucks vlog-to-camera on "posting videos" (a talking selfie over a talking head reads as more talking), the lake plunge, the cafe/hug on the close and the convocation stage on "university career". Kept: Laurier stage + diploma on "finished at Laurier", Brantford office, Golden Run crowd. He also re-cut the ending from the raw take (297 s "still that sense of insecurity" -> 334 s "keep trying new stuff" -> 349 s "keep showing people that energy" -> "keep being weird" -> sign-off) and left it uncaptioned.
+- **Then: "more b-roll all around so I can pick and choose, put too much."** On HIS export, lane 1 = the pick, lanes 2-4 = disabled alternates (V to swap), titles lifted above. 62 clips, 28 spots. He enabled 5 alternates, disabled 6 picks, dropped ~15. Do this by default when he asks for "more B-roll": options, not one answer. Script: `XML/Babi edits/addbroll_v5.py`.
+- **What he kept (V5 final):**
+  - "I still don't fully know how I got this job" -> **office BTS of himself making content**: IMG_0157 (him with the mic rig) starting on the END of the previous line and bridging the cut, then IMG_6709 (him filming Stu in the studio, phone in frame) 1.17 s, IMG_6960 3 (him editing at the monitors) 1.1 s. For HIS story, his desk/editing/filming is right (the "never Babi at a desk" rule is for Stu/office stories).
+  - "posting videos online, being weird" + "uncomfortable situations... embracing" -> **ONE continuous montage across both lines** (10.6-17.0 s, 6.5 s), 6 different clips at 0.8-1.0 s (last 2 s): BC shocked face, night laugh, trail run, laughing on a run, cliff fist-pump, Camp T cave crawl. Mixed trips in one burst; no jump cuts. Face back only for "the things that make me me".
+  - "Is it a traditional job? Hell no." -> covered the WHOLE line incl. the punchline: coworkers laughing (IMG_6744, from before the line) -> him + coworker laughing (6743) -> him smiling (6721).
+  - "learned more than university" -> him working (IMG_6961 3, 6965 3). He removed the writing shot and the convocation stage again.
+  - "sense of insecurity... where this will lead" -> all 4 quiet landscape/driving shots kept (beach sunset, mountain road, lake drive, lake reflection), 1.1 s each.
+  - "keep trying new stuff" -> laughing trail run, BC laugh, lake, each ending on a spine cut.
+  - **Close on his face:** he disabled every option on "energy that makes you uniquely you", "keep being weird" and the sign-off.
+  - Boss line: he cut in IMG_7809 (Stu's phone, Babi at the airport table) as a 1.2 s **spine** cutaway with its own room audio, no captions. It had been sorted into the wrong shoot (Bridget cockpit): a second phone's clips from the same place need checking against every shoot of the day.
+- **After he re-cuts, caption his new parts** in the reel's existing style (clone one of his titles; 2-3 word chunks, active word yellow), from a transcription of the cut audio. Whisper heard "brett" for "brag" and hallucinated "it's good" on a silent cutaway: check isolated short pieces with 5 s of context. Script: `XML/Babi edits/caps_v6.py`.
+
 ## Full changelog
+- 2026-12-01 v1.5: Airport Story desk rounds: B-roll options stacked on his export, his-own-story B-roll (office BTS of himself, multi-trip weird montage across lines, punchline covered, close on face), caption his re-cut.
 - 2026-11-27 v1.4: walk-and-talk reference-reel captions (trial), Laurier round-2 notes (pop −16 dB, song to the end, photo lane, no repeated photos, office B-roll on panel moments, Vine boom).
 - 2026-11-23 v1.3: charity promo overlays (cards above the head, Commons photos, caption diff, export/replace flow).
 - 2026-11-22 v1.2: compound-clip (ref-clip) caption bug, per-piece second transcription pass, verify-import rule (Nov 22 Tony).
