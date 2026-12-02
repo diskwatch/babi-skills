@@ -7,6 +7,8 @@ description: Ariel ("Babi") playbook for knowledge / teaching reels. These are o
 
 **Shared settings and tools: read `~/.claude/babi-skills/shared/SETTINGS.md` first.** It covers Rec. 709, the Instagram safe zone, caption geometry, Replace-in-place, and Final Cut import gotchas.
 
+> A short skit that SELLS one product or site ("Stu, are you on the phone?" → "this tool grades your sales page") is a **product skit**: see babi-simple-reels › Product skits (no music, product headers, a screenshot per step).
+
 A knowledge reel **teaches**. The speaker explains something, and every few seconds a photo pops up showing exactly the thing he just named. The photos are internet images, not our own B-roll. The talking head stays on screen the whole time; photos sit *over* it.
 
 ## Default layout (normal knowledge reels: just a person talking)

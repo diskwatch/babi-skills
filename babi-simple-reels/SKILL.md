@@ -24,6 +24,26 @@ A simple reel is one speaker and one message, usually 30–60 s, made from takes
 5. **Open on the hook.** The first line should be the most striking claim or number, not "Hey guys".
 6. **End on the CTA** if there is one (for example, IMG_0087 7.0–11.6 s for Black Friday), then cut out right after the last word.
 
+## Product skits (a short scene that sells a product or site) (Babi, 2026-12-01, Grade My Sales Page)
+Short skits that exist to sell one product: e.g. someone asks "Stu, are you on the phone?" / "Dude Stu, what are you doing?" and he turns
+to camera: "I was just telling them about this tool… you put in your URL and it grades your sales copy…". 12 takes in, 5 reels out (Dec 1, plane, `Media/TRAVEL/Dec 1 Stu Tool Skits`).
+- **No music.** Babi took the songs off all five ("for all the skits do no music"). Dialogue at 0 dB, the room tone is enough. Pops stay (−16 dB).
+- **The header is about the product, never the person or the scene.** Before → after:
+  "Caught Stu on the phone mid-flight" → "This tool grades your sales page"; "POV: you sit next to Stu McLaren on a plane" →
+  "What grade would your sales page get?"; "The tool Stu won't stop talking about" → "Find out what's wrong with your sales page".
+  Still a setup, not the full pitch (core rule 4).
+- **Show the product as it's named, in the order you'd use it.** Screenshots of the real site (Babi provides them) pop on the words:
+  the site name or "URL" → **the browser URL bar with the address**; "put in your URL/website" → the form with a link typed in;
+  "click the button" / "goes through your copy" → the loading/"reading your page" screen; "grade / best practices" → the results;
+  "suggestions / what to change" → the fixes list (hold ~3 s). One screenshot per step, a different one each pop.
+- **One take = one reel.** Each retake is a complete skit; keep the take continuous (no punch-ins, `min_pause` 9 in `fp story`), start
+  ~0.4 s before the opener line so the camera swing is in, end on the last word. Pick the last clean take per opener; skip takes that
+  misname the product (2224 said "creates" for "grades").
+- **Layout when the speaker sits low** (window seat, face at y ≈ 880–1300): screenshots in the top band (top edge y 250, ≤ 430 px tall,
+  ≤ 640 px wide, centre y ≈ 470), header only until the first screenshot (it would run across it), karaoke captions on the chest
+  (`cap_ty` −5.6 ≈ y 1440). Same idea as the heytony.agency reference (instagram.com/p/DgaBsT3BJGK).
+- Domains are spelled out in captions: "grademysalespage.com" (fp PROPER map), yellow.
+
 ## Captions (default for these reels; still confirm with the user)
 - One word at a time, **Avenir Next Heavy, all caps**, white with a black outline and a soft shadow, just below centre.
 - **Numbers and key words in yellow.**
@@ -60,6 +80,7 @@ This lives in the same skills repo as the others (see babi-storytelling's "Updat
 3. Commit and push.
 
 ## Changelog
+- 2026-12-01: product skits: no music, product headers (not the person), screenshots of the site on each step (URL bar on "URL"), one take per reel, top-band layout when the speaker sits low.
 - 2026-11-14: shared settings/tools moved to `shared/SETTINGS.md` (applies to all Babi skills).
 - 2026-11-14: projects always Rec. 709 (sequence format colour space).
 - 2026-11-14 v0.1: split out from the Black Friday reel lessons (best takes, no laughing or stumbles, tight cuts, social captions, edit in Final Cut).
