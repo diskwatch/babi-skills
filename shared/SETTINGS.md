@@ -155,3 +155,8 @@ Learned from his fixes to 12 edits built from raw footage (`Fall26/Exports/Trial
   - Background `app_menu` Paste is refused (clipboard), so this needs full-screen control.
 - **Reading Babi's finished edit without taking his screen:** File › Export XML is disabled in the background. Use his export instead (`Exports/OFFICE/<project>.m4v`): frame-diff cuts, whisper for timings, RMS bursts for SFX, cross-correlation against candidate songs for the music offset and gain, and pixel scans for caption size and position. `Original Media/` in the event lists every file he added (e.g. his own regenerated images). Find new songs with `find … -newermt` on ~/Downloads and the Songs folder.
 - **Music level check:** ffmpeg `ebur128` on the dialogue render and on the song slice at its dB; a bed 12–15 LU under speech sits well (Take Five at −15 dB was 13.4 LU under).
+
+**Editing Babi's own export (Dec 3, Sage V5 "DTD validation failed"):** new connected items (B-roll, titles, stills) go *before* any
+`keyword`/`marker`/`audio-channel-source`/`filter-*`/`metadata` child of a clip, never appended at the end. Validate every XML before
+handing it over: `xmllint --noout --dtdvalid <copy of FCPXMLv1_15.dtd> file.fcpxml` (the DTD is in
+`/Applications/Final Cut Pro*.app/Contents/Frameworks/Interchange.framework/Versions/A/Resources/`; copy it out first, the path has spaces).
