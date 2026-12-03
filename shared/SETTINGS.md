@@ -34,6 +34,7 @@ Measured from Babi's re-edits of 12 Laurier reels: 38 edge changes, captions, he
      - "I knew I failed calculus. then my professor winked" → "POV: ur back at Laurier getting flashbacks"
      - "what I'd tell my 21-year-old self" → "Laurier Student asks alumni: "What would you tell your 21-yo self?""
    - POV, quoted questions and emoji are OK.
+   - **Headers get a thin black outline** (Babi, 2026-12-03 Sage V4: "you should do that from now on"): FCP `strokeColor="0 0 0 1" strokeWidth="-2"` on the header's white Helvetica Neue Bold 36, shadow kept. Field Producer's builder (`fp/story.py`) does it by default. Note: the emoji in a header rendered as a blank box in the phone preview (Sage V1); leave emoji out of preview-burned headers.
    - On seated shots put the header at Position ≈ 385 (y ≈ 315), just under the 250 px band. On walking shots he sometimes lowers it to stay off the head.
    - **A header never runs across a photo.** In Bookstore Amy he split the header and dropped the second half under the photo.
 5. **Every reel gets a song; don't stop to ask.**
