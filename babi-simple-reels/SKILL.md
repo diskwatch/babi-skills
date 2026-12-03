@@ -79,7 +79,16 @@ This lives in the same skills repo as the others (see babi-storytelling's "Updat
 2. Add a changelog line.
 3. Commit and push.
 
+## Collab ticket reel (Sage $47, Stu + Bari, Babi's V4 re-edit, 2026-12-03)
+- **Keep the context words even when they repeat.** Claude cut "the same way [today as they did in January]"; Babi put it back ("you need that context") and asked for B-roll over it instead.
+- **Hook: slow zoom-in** (keyframed scale) on the first line, then a 1.12 punch-in on the payoff half ("you lost money this year").
+- **Pick the take that sounds clean over the one with the exact script line:** he swapped the "$47" take (mic sounded off) for "We are charging for this… 100% goes directly to charity" and put the price on screen instead ("$47 / helps build schools in Kenya", then "100% to Village Impact" on "directly to charity").
+- **"We used to host the biggest in-person events" → big-stage photos** (huge crowd + screens), then her own camera pan on "now it's all virtual". No B-roll on "I changed almost everything".
+- **A song even on a "raw" brief:** he added Miss Alissa (Jack Style) at about −16 to −22 dB with keyframes.
+- **Captions after he re-cuts: re-transcribe each cut piece** (not the raw take's word times), or words at the cut edges drop ("If", "This", "virtual").
+
 ## Changelog
+- 2026-12-03: collab ticket reel lessons (context words stay, zoom-in hook, clean-audio take + price on screen, stage photos, captions from cut audio).
 - 2026-12-01: product skits: no music, product headers (not the person), screenshots of the site on each step (URL bar on "URL"), one take per reel, top-band layout when the speaker sits low.
 - 2026-11-14: shared settings/tools moved to `shared/SETTINGS.md` (applies to all Babi skills).
 - 2026-11-14: projects always Rec. 709 (sequence format colour space).
