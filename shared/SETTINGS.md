@@ -13,6 +13,8 @@ Measured from Babi's re-edits of 12 Laurier reels: 38 edge changes, captions, he
    - **Never cut inside a first word.** Start ≈ 0.06 s before the 10 ms RMS onset; soft onsets run −25 to −45 dB. He restored 5 clipped words ("how", "had", "it's", "be", "we").
    - **One-line-per-file takes:** whisper's first-word time runs ~0.5 s early, so cut the head to the RMS onset. He trimmed +0.50 to +0.93 s of silence on 7 takes.
    - **Tails end ≈ 0.08 s after the decay.** He cut 0.18–0.30 s of silent tail 9 times.
+   - **Start in the silence right before the word, never on it (Babi, 2026-12-04 Sage room reels: "not jiggity-jaggedy, clickety-clackety").** His own pause cuts (every pause ≳ 0.3 s out) landed 4 of 26 ins inside a word ("we saw", "So, now", "But"). Rule: in = speech onset (10 ms RMS above ≈ −42 dB, after ≥ 40 ms of quiet) − 0.05 s; out = decay + 0.04 s (never more than +0.12 s past his out unless his out clips a word). Where two words run together with no silence ("because|we saw"), cut at the energy dip between them and check by ear (re-transcribe from the cut point). Give every spine clip a 1-frame audio fade in/out. Restarts inside a kept piece ("and um, they don't have, and they can…") come out.
+   - **Room/talk moments: headers in the speaker's voice.** He rewrote "How Stu got his highest completion rate ever" → "How we had our highest year of completion rate" and "Stu stopped teaching 60-minute workshops…" → "Why we stopped teaching 60 minute workshops".
    - **Let the reel's ending breathe:** keep the closing kicker or laugh. He added +1.12 s and +1.72 s ("So, you know, there's that too.").
 3. **Captions sit on the chest, measured on a frame of each shot:**
 
