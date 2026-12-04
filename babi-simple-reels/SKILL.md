@@ -87,7 +87,14 @@ This lives in the same skills repo as the others (see babi-storytelling's "Updat
 - **A song even on a "raw" brief:** he added Miss Alissa (Jack Style) at about −16 to −22 dB with keyframes.
 - **Captions after he re-cuts: re-transcribe each cut piece** (not the raw take's word times), or words at the cut edges drop ("If", "This", "virtual").
 
+## Speaker interviews (Sage Day 2, Katelyn Bourgoin, Babi's re-edit, 2026-12-04)
+- **Open on their intro.** Babi put her "Who are you and what do you do? I'm Katelyn Bourgoin and I help…" clip (IMG_2674) in front of the Q&A, header over it, and asked for captions on it. Claude had left the intro out ("you totally missed that").
+- **Get the name right:** whisper heard "Katelyn Burglane" and "Caitlin Burgoyne". The real spelling was on the event's speaker wall behind them (crop a full-res frame). Check the brief, the wall or the lanyard before you caption a name.
+- He took the song off this one (two people talking in a noisy room).
+- A second version can add their other answers from the same sit-down at the end (V3: + "where's our role now", 63 s).
+
 ## Changelog
+- 2026-12-04: speaker interviews: open on the intro clip, name spelling from the speaker wall, no song.
 - 2026-12-03: collab ticket reel lessons (context words stay, zoom-in hook, clean-audio take + price on screen, stage photos, captions from cut audio).
 - 2026-12-01: product skits: no music, product headers (not the person), screenshots of the site on each step (URL bar on "URL"), one take per reel, top-band layout when the speaker sits low.
 - 2026-11-14: shared settings/tools moved to `shared/SETTINGS.md` (applies to all Babi skills).
