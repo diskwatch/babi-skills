@@ -93,7 +93,15 @@ This lives in the same skills repo as the others (see babi-storytelling's "Updat
 - He took the song off this one (two people talking in a noisy room).
 - A second version can add their other answers from the same sit-down at the end (V3: + "where's our role now", 63 s).
 
+## Run-club promos (Golden Run Promo V3, Babi's posted edit, 2026-12-05)
+- **Header = the event and the date, not a question.** "Oakville, who's running with us this Sunday?" → "Oakville Run Club / Sunday, Dec, 6th!!".
+- **B-roll must be sharp.** He swapped the first shot (IMG_4918, 1280×720 iPhone clip) for a wide street of runners: "a little bit low quality". Check resolution before picking (`ffprobe`); skip 720p sources when a 1080p/4K shot of the same moment exists. Real run-club footage lives on Babi's 2TB (`Fall26/Media/Vlogs/<date> …/B-Roll`).
+- **He swapped the George St crossing for the crowd gathered in the square** on the meeting-place line: show the people, not just the corner.
+- **End on the behind-the-scenes reveal that pays off the hook.** "If this room looks trippy…" now ends on a phone filming him in front of the screens ("Is that me shooting the video?"), 21 s → 31 s.
+- Song: Walking On A Dream (his usual promo song) at −17 dB stayed.
+
 ## Changelog
+- 2026-12-05: run-club promos: event+date header, no 720p B-roll, crowd over the place line, end on the BTS reveal.
 - 2026-12-04: speaker interviews: open on the intro clip, name spelling from the speaker wall, no song.
 - 2026-12-03: collab ticket reel lessons (context words stay, zoom-in hook, clean-audio take + price on screen, stage photos, captions from cut audio).
 - 2026-12-01: product skits: no music, product headers (not the person), screenshots of the site on each step (URL bar on "URL"), one take per reel, top-band layout when the speaker sits low.
