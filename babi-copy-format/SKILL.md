@@ -60,6 +60,7 @@ Save it as `format-spec.json` next to the project's XML. Example fields: `{durat
 "That's why you watch the reference reel, find the song, and find the sound effects." Never report "no SFX" or keep a stand-in song without doing all of this:
 - **SFX: look for identical bursts at the cuts.** Take the RMS (10 ms) around every cut of the same kind. If the same shape repeats each time (here −17 dB for 90 ms on every AI cut, none on the cuts back), it's one SFX sample. The SoundAnalysis classifier misses short hits under music, so don't trust "nothing found" from it.
 - **Identify it by spectrum, not label:** average the 9 bursts (the music cancels out) and take band energies. 600–2400 Hz with nothing above 4.8 kHz means a tonal **pop**, not a whoosh, because a whoosh has highs. Then match onsets in the SFX library by band profile plus envelope (`scripts/find_ref_sfx.py`). Winner: `Songs/new/10 Pop sound effect for your video ✨ 4.mp3` at 16.93 s.
+- **A quiet bed is still a song (Babi, 2026-12-07, Calm Your Boss Pt2: "what's the song?").** I said "no music" because the gaps between lines were quiet. In fact the 10 ms RMS floor never went below −40 dB (a quiet room sits near −60) and no 0.5 s window dropped under −26 dB: that floor WAS the song, 16.6 dB under the voice. **First read the reel's audio line:** have the web-fetch agent read the reel page (`instagram.com/reel/<id>/`). It shows "Artist•Song" and a `/reels/audio/<id>/` link (here "Adrián Berenguer•Little Things"; yt-dlp's info.json had no track). Then download it (`yt-dlp -x --audio-format mp3 "ytsearch1:<artist> <song>"` into `Songs/new/`). Confirm it and find the offset by correlating the song with the reel **only in the gaps between lines** (corr 0.52 at the right offset vs ~0.02 at random ones; whole-reel chroma was too weak, 0.72 vs a 0.66 median). The reel started the song 2.9 s in. Set the level from the ratio: least-squares gain over the whole reel → bed RMS vs voice RMS, then apply the same ratio to our voice (it came out at −17 dB).
 - **Song:** if Instagram says "Original audio" (no tag), the classifier still names the instruments: brass + strings + pizzicato = a classical or comedic orchestral piece. Babi found it himself: **Mozart, Eine kleine Nachtmusik K.525 I. Allegro**, started from the top. Next time, try these first:
   - well-known classical pieces matching the instruments, downloaded into `Songs/`
   - chroma-match the music-only stretches against the library (the reference's own song gives ≥0.97; random songs give ~0.89)
@@ -75,6 +76,7 @@ Read the matching section of `FORMATS.md` before copying a similar reel. Each on
 - **Mashed-up guest testimonials (Immersion Day):** alternate guests per line, B-roll of the people presenting, bleep and blur company names.
 - **Camera-roll montage (Otis Redding):** one lowercase line, a hard cut on the drop, montage cut on the song's phrases.
 - **Walk-and-talk small captions (Laurier, 2026-11-27):** lives in babi-storytelling.
+- **Rude line → "why it works" skit (Calm Your Boss, 2026-12-07):** a mid-frame IG text-box header on the intro only, small white captions, a quiet song bed.
 
 ## Updating this skill
 This lives in the same skills repo as the others. After the user reacts to a copied format, add what they kept or changed, with numbers, then commit and push.
@@ -82,6 +84,7 @@ This lives in the same skills repo as the others. After the user reacts to a cop
 - New formats go in `FORMATS.md` (worked example + Babi's fixes) with one line in the list above.
 
 ## Changelog
+- 2026-12-07 v0.14: quiet beds count as songs: read the reel's audio line, match the song in the gaps, copy the bed/voice ratio (Calm Your Boss Pt2, membershipio DgNpU3OuSvV).
 - 2026-11-25 v0.13: camera-roll montage format (Otis Redding reel), laughter + Vision clip catalog.
 - 2026-11-23 v0.12: shake hands trial-reel variants V3–V10 from Babi's V2 (his V2 changes read from the DB, later-start + fast-cut recipe, multi-project fcpxml, Locate… import).
 - 2026-11-20 v0.11: Immersion Day v3: quicker B-roll with faces between, shake scoring, B-roll muted (srcEnable ignored), bleep + blurred caption for company names, bleep-hook version.

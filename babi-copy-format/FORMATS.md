@@ -89,6 +89,13 @@ Reference: 71.7 s, 16:9, one lowercase Helvetica-style line over a quiet shot (0
 - **Finding clips in 2,465 summer files:** Apple SoundAnalysis laughter scan (laugh_scan.swift, ~1 s/clip, 6 shards in parallel) ranks the funny moments; Apple Vision VNClassifyImageRequest on 3 frames/clip tags scenery. Saved as a reusable catalog (`Babi's 2TB/Babiontherun/CLIP CATALOG/`). Sony C*.MP4 (pcm_s16be) can't be read by SNAudioFileAnalyzer; Babi said skip them.
 - Babi's version: 9:16, opener = night ferry wake, line "i didnt know these were the good days yet" (no punctuation), payoff = cold lake plunge, button = cat charging the camera; event also holds 10 "Alternates" (keyword) next to the "In Reel" clips so he can swap. Builder: `~/Code/Claude Projects/Summer Camera Roll Reel/build_reel.py`. Imported into Fall26 20261018_1446_EDT, event "Nov 25 Summer Camera Roll". Not yet reviewed.
 
+## Rude line → "why it works" skit (worked example: membershipio DgNpU3OuSvV "Top 5 phrases to calm your boss down", 2026-12-07)
+- One locked-off take. He says the rude line leaning into the lens, then the polite "It shows that…" line standing back. ×4–5, then "Hope these help". No jump cuts inside a line; about 0.2 s between lines (in = onset − 0.08, out = decay + 0.12).
+- Header: an Instagram text box (black rounded box hugging each line, condensed white text + emoji) in the MIDDLE of the frame (y 909–1295), only during the intro line. In FCP: a PNG box (`Stills/Header box.png`) on lane 1 + one Avenir Next Condensed Medium 40 title per line.
+- Captions: small white Helvetica Neue Bold (FCP 28 ≈ 487 px for "Do you want to take"), sentence case, punctuation kept, chunks ≤ 20 chars, y ≈ 1385 (Position −252), soft shadow, no outline.
+- Song: Adrián Berenguer "Little Things" from 2.9 s, −17 dB (the reference's bed is 16.6 dB under the voice). No SFX.
+- Builder: `Media/OFFICE/Dec 7 Calm Your Boss Pt2/_pipeline/build_calm_boss.py` (`--v2` adds the song, `--preview` renders).
+
 ## Lessons from copying ez.romo (v3 → v4 review)
 - **Read the user's re-edit before rebuilding.** Use File › Export XML on their project; FCP 12.x writes a `.fcpxmld` bundle, so read `<name>.fcpxmld/Info.fcpxml`. Diff the spine (clips, start, duration, `timeMap preservesPitch`) and the connected SFX against what you built. Here the export showed the user had turned pitch off on all 7 retimed clips, which is more than they mentioned.
 - **Build an SFX frequency table across ALL of the creator's reels** (24 for ez.romo), not one. Counts: frog opener 3, duck/goose 5, slap 5, fly buzz 5, boom 3, door/whoosh 6, sheep 2, gong 2, choir 1, foghorn 1. Air horns came almost entirely from one reel, and the user cut them, so weight by how many reels use a sound, not by total hits.
