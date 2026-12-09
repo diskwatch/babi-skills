@@ -65,6 +65,15 @@ When a cut is done, compare it against this checklist. Is the B-roll on-topic an
 - **Interview with a store owner (Christmas store, 2026-12-02; details in LESSONS.md):** one thread only (hook -> origin -> the answer to the header -> the fun bit); drop lists and side stories. Keep Babi's question when it's the viewer's question. Let a visual moment (the dog greeting) run. After he re-cuts, rebuild every caption from the cut audio. "Tighter" on a tight cut = drop lead-ins, repeats and fillers, not pauses.
 - **Unscripted event soundbite with B-roll (Sage mastermind, 2026-12-03):** Stu explaining an activity to the room, one take. V2 had 23 pause cuts in 29 s; Babi: "way too many cuts… super choppy… don't cut out the dead spaces." Keep the take whole (`uncut: true`, no punch-ins), cut only to reorder (his opener came from the end of the clip), and let the B-roll of people talking carry it. He also wants a fitting song even when the brief said no music (Green Onions, −18 dB). Round 2 (his V3 export): he removed the song after all, trimmed the head and one 0.46 s pause himself, then asked for subtle pause trims that keep ≥ 0.25 s after the last word ("don't cut it too close to where he finishes"), B-roll shots of even length (~1.25 s, not 1.0–2.8 s), and a quiet pop (−24 dB) when the name card appears.
 - **B-roll ends exactly on a cut, never just before it (Babi, 2026-12-03, Sage 4 questions):** "it feels like it's flashing because the B-roll ends and then, boom, next clip." On uncut takes, split the line where the B-roll should stop (an invisible same-take cut) so the B-roll's out point IS a cut; or run it to the line end. The ≥ 0.8 s gap allowance is gone for these reels. Also: when whisper of the cut drops the opening words, split the first phrase into its own line before using `caption_text`, or the reviewed text gets spread and lands 0.5–0.7 s late.
+- **Charleston fundraiser story at the desk (2026-12-09; numbers in LESSONS.md), 105 -> 84 s:**
+  - Cut lines that announce, restate or react ("I didn't know if we'd pull it off", "didn't get off to the best start", "me too",
+    "everyone was on board", re-explaining the offer). Keep chronology beats that have footage ("then we started running our panels").
+  - B-roll ≈ 50 % on a recap story, shots 0.5-0.9 s (none > 1.7 s), bursts may start on a spine cut and run across 2-4 cuts.
+  - Literal and chronological: the trip from Babi's own travel footage (gate, boarding, selfie on the plane, arrival, the hug).
+  - The raw live reveal is a ~2 s flash ("Yo! Yo!"), then Stu says the number.
+  - Named charity: its logo above the head + a photo of who it helps on the chest, one pop. No pop for people seen in the footage.
+  - One song all the way; restart it at a phrase on the payoff line; fade it out so the closing line plays dry.
+  - He edits title-free: give the cut, then caption his locked export (`field-producer/scripts/caption_export.py`).
 Each rule came from a correction Babi made. The dated sections in `LESSONS.md` have the measured numbers, clips and builders. Read the matching one before building that kind of reel: Nov 16 talks, Give Oakville, Q&A hypotheticals, Immersion Day story, raw-retake stories, compound-clip captions, charity promo overlays, Laurier.
 - **B-roll timing:**
   - A burst starts ≈ 2 frames before the key word.
@@ -239,6 +248,7 @@ Babi asked for this on reels where the speaker walks and talks to camera (Laurie
 - **Waiting on Babi's verdict;** record what he keeps or changes here.
 
 ## Changelog
+- 2026-12-09 v1.8: Charleston fundraiser desk round (cut restating beats, 50 % B-roll at 0.77 s, one re-phrased song, charity logo+photo, caption his lock).
 - 2026-12-03 v1.7: unscripted event soundbite = keep the take whole (no pause cuts) + a song (Sage).
 - 2026-12-02 v1.6: Christmas store desk round (one-thread interview, more B-roll on his cut, captions rebuilt, tighter = fewer words).
 - 2026-12-01 v1.5: Babi's own story (Airport Story desk rounds): stacked B-roll options, office BTS of himself, weird montage, close on face.

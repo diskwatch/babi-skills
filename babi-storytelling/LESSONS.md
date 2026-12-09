@@ -138,6 +138,47 @@ Babi interviewing a Christmas sweater store owner (Uncle Kyle, King St, Charlest
 - Song: Green Onions at -18 dB with a 2 s fade-out at the end (his).
 - Builder: `XML/Babi edits/build_v5_v7.py` (V5 more B-roll, V6 no dog, V7 tighter, all from his V4 export).
 
+## Charleston fundraiser story at the desk (our V2 -> his edit, 2026-12-09)
+Stu to camera (IMG_3503, 17 min of producer-led retakes): 3 fundraisers cancelled -> flight -> Sage mastermind -> "buy people's time" offer
+-> live Friday -> $325K in one night -> gratitude/Kenya -> "right room". Our V2 (Field Producer, `_pipeline/decisions/chs-fundraiser-v2.json`)
+was 105.3 s; his edit is 84.0 s. Both in `Media/TRAVEL/Dec 7 Stu Charleston Fundraiser Story/XML/` (his under `Babi edits/`).
+- **Lines he cut (-21 s): beats that announce, restate or react, not ones that move the story.**
+  - "And honestly, I didn't know if we'd pull it off." (restates the stakes the first line already set)
+  - "We had a $250,000 goal." (the number goes; the payoff "$325,000" stands alone)
+  - "We didn't exactly get off to the best start either." (a bridge announcing the next beat; the flight line does it)
+  - "And then somebody else said, honestly, me too." + "And what do you know? Everyone was on board." (room reactions after Ryan's idea)
+  - "Pick an hour with anybody in that room." (re-explains the offer Ryan's line just gave; "So that's exactly what we did" carries it)
+- **A line he put BACK:** "And then we started running our panels." (743.8 s; we had dropped it as off-script). A chronology beat
+  with strong footage (panel on stage, IMG_2935/IMG_3010) earns its place.
+- **The live reveal is a flash, not a scene:** IMG_3075 (crowd + Stu on the broadcast) 7.8 s -> 1.87 s ("Yo! Yo!" only, src 8.10-9.97)
+  + "I can't believe this total" 1.13 s, then straight to Stu's "$325,000" line.
+- **B-roll, measured:** coverage 41 % -> 52 %; 34 -> 51 shots; median shot 1.17 -> 0.77 s (range 0.5-1.7 s; our 2.4 s and 3.5 s
+  shots are gone). Bursts of 2-5 shots on connected storylines, jump-cutting 1-2 clips, often starting ON the spine cut (7.27, 16.50,
+  35.40, 55.27, 68.20) and running across 2-4 spine cuts (28.8-33.0, 40.3-44.9, 50.3-53.7) instead of stopping at each line.
+- **His picks, literal and chronological, from his own travel vlog footage** (we used Bridget's cockpit clips):
+  - "betting on this one" -> Stu planning at the rental (PERSONAL/Dec 1-2 Charleston/IMG_2298 @9.2, @2.5)
+  - "flight got delayed... last two to board" -> `TRAVEL/Dec 1 YYZ-ORD Flight + Connection/` IMG_2180 (aisle), IMG_2191 (Stu grinning at
+    the gate), IMG_2201 @1.7/@25.9 (gate desk, boarding), IMG_2202 @0/@5.1 (Babi's selfie with Stu on the plane)
+  - "we made it" -> CHS Arrival curb walk IMG_2250; "caught up with some friends" -> the hug, IMG_2313 + IMG_2325 jump-cut x3
+  - "started the mastermind" -> "Welcome to Sage / Village Impact" screen IMG_2465 x2, then the room IMG_2505, IMG_2516
+  - "live broadcast" -> broadcast control wall IMG_2696 x2; "home run" -> Stu presenting IMG_2546, IMG_2548
+  - "asked everybody in that room" -> IMG_2753 (Stu, mic), IMG_2673, IMG_2703 x3 (the whole group standing)
+  - Ryan -> IMG_2518, IMG_3015 (panel), IMG_2594, IMG_2556; "went live" -> IMG_2889 x2, IMG_2915 (Zoom wall), IMG_2917
+  - Russell "on the call" -> IMG_2922 (Zoom on the TV), IMG_2928 x2; panels -> IMG_2935 x2, IMG_3010 x3
+  - "found out live" -> IMG_3044 (laughing), IMG_3051 x3; gratitude -> IMG_3075 x2, IMG_3080 x2 (crowd cheering)
+  - Close (Kenya impact + "right room"): Stu's face, no B-roll (as the rule says).
+- **Charity pop: logo + who it helps, together.** On "goes to our charity" (23.57 s, 1.83 s): Village Impact LOGO above the head
+  (lane 2, scale 0.74, position y +21.5) + a photo of Kenyan students on the chest (lane 3, scale 0.61, y -22), one pop at -16 dB.
+  A named charity is the exception to "no logo cards". He removed our Kenya crowd pop and the Dean Graziosi photo + Ding (Dean is
+  on the broadcast footage; no pop needed).
+- **Music: ONE song, re-phrased at the payoff, out before the last line.** Sparky Deathcap - September (Instrumental) 4
+  (`Songs/STORYTELLING/Jack Style/`), from 0.9 s, -12 dB under the hook, -15 dB from ~4 s. At "we had raised over $325,000" (62.7 s)
+  he cut the song and restarted it from 44.3 s (a phrase start), then faded -15 -> -96 dB over 77.6-79.6 s, so the closing line
+  ("it's just a great reminder... right intentions") plays dry. Ours had three cues (piano -> Timeless drop -> piano).
+- **He works on a title-free cut:** he deleted all 398 caption/header titles while editing and asked for captions after locking.
+  Captions on his export: `field-producer/scripts/caption_export.py` (cut audio -> medium.en -> karaoke, DTD-safe insert).
+  Whisper on that cut heard "No! No!" for "Yo! Yo!" and invented "And" before "Because" (270.77 s); `--fix-at` fixes them.
+
 ## Full changelog
 - 2026-12-02 v1.6: Christmas store desk round: one-thread interview cut, keep the viewer's question, more B-roll on his cut, rebuild captions after his re-cut, "tighter" = cut words not pauses.
 - 2026-12-01 v1.5: Airport Story desk rounds: B-roll options stacked on his export, his-own-story B-roll (office BTS of himself, multi-trip weird montage across lines, punchline covered, close on face), caption his re-cut.
