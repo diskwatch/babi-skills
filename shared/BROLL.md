@@ -40,6 +40,15 @@ Path shorthand: `B` = `/Volumes/4TBSSD_4/Babi NR Content`, `O` = `B/Media/OFFICE
 | Stu's phone: Babi at the airport table | `B/Media/TRAVEL/Dec 1 YYZ CHS/B-Roll/IMG_7809.MOV` | 13.2 | Kept as a spine cutaway on the boss line |
 | DELETED by Babi | Starbucks vlog-to-camera IMG_8259, lake plunge IMG_9727, cafe IMG_9757, hug IMG_4583, hard hat IMG_1125, yellow dance IMG_1159 2, camera monitors IMG_6724, studio wide IMG_6707, writing IMG_6737 | | Talking selfies over talking, and anything on his close |
 
+## 0c. NR B-Roll copy pack on Babi's 2TB (Dec 10 2026)
+Babi asked for work B-roll on the 2TB for talking reels about his job. 48 clips (2.2 GB) copied to
+`/Volumes/Babi's 2TB/NR B-Roll/` in six folders (01 Me at work, 02 Office and team, 03 Stu, 04 Events and crowds,
+05 Work travel, 06 Christmas Day Dec 9). Its `README.md` + `nr_broll.json` give each clip's original path here,
+in-points and approval: 30 are tier A/B/C rows from this file; 18 are Claude's contact-sheet picks (marked CLAUDE, no
+Babi verdict yet) from `Oct 19/20 Day at NR`, `Oct 16 First Day`, `Dec 9 NR Christmas Day`, `Dec 10 Day at NR`
+and `TRAVEL/Dec 1 YYZ CHS/B-Roll/IMG_2144`. When he keeps or deletes one, record it here and in that README.
+For what every folder on this drive is, read `WHERE-IS-WHAT.md` (and `_INVENTORY.md` for counts).
+
 ## How approval is tiered in this file
 
 | Tier | Meaning | Where it appears |
@@ -134,6 +143,8 @@ Clip locations
 ---
 
 ## 2. Folder map of `O` (Media/OFFICE)
+
+_Frozen at Nov 27. Folders added since (Nov 30 CL7 Ad4 AntiAI, Dec 7 Calm Your Boss Pt2, Dec 9 NR Christmas Day, Dec 9 Pocket Producer Reel, Dec 10 Day at NR) and the rest of the drive are in `WHERE-IS-WHAT.md`._
 
 Counts = video files (recursive) / stills. "XML builder?" = a `.py` builder or an FCPXML export lives in the folder. "Transcript?" = a words/transcript json or folder exists.
 
