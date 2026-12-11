@@ -1,0 +1,30 @@
+{
+ "final": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Exports/Yaps/Dec 2026/Dec 9 Online Money V1.mp4",
+ "out": "<scratch>/out/Dec 9 Online Money TRIAL 2.mp4",
+ "dur": 63.466667,
+ "zoom": 1.0,
+ "zoom_cy": 0.5,
+ "grade": "cool",
+ "extend_frames": 9,
+ "header": {
+  "old": [
+   "How much money I actually",
+   "make with social media..."
+  ],
+  "new": [
+   "How much money I really",
+   "make from social media..."
+  ],
+  "plate_from": 10
+ },
+ "audio": {
+  "dialogue": "<scratch>/online-money/dialogue.wav",
+  "pops_from_final": true,
+  "song": "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/In Motion (HD) - From the Soundtrack to _The Social Network_ 4.mp3",
+  "song_in": null,
+  "ref_song": "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/In This Shirt 4.mp3",
+  "ref_in": 0.0,
+  "ref_db": -21,
+  "song_trim_db": -2.2
+ }
+}

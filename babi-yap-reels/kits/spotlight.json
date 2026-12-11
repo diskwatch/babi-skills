@@ -1,0 +1,76 @@
+{
+ "id": "spotlight",
+ "project": "Yap Kit - Spotlight Effect",
+ "title": "I care what people think. I post anyway. (spotlight effect)",
+ "header": "Why it feels like everyone is watching you",
+ "header_until": 7,
+ "caption": "Brave: caring what people think and doing the thing anyway.",
+ "song": {
+  "file": "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/In This Shirt 4.mp3",
+  "in": 0,
+  "match": [
+   "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/Hand Covers Bruise (HD) - From the Soundtrack to _The Social Network_ 4.mp3",
+   6.14,
+   -11
+  ]
+ },
+ "yellow": [
+  "care",
+  "spotlight",
+  "effect",
+  "cornell",
+  "manilow",
+  "half",
+  "quarter",
+  "themselves",
+  "anyways",
+  "decide"
+ ],
+ "lines": [
+  "Has anyone ever told you, just don't care about what people think?",
+  "Well, one, I think they're lying. But two, there is some truth to it.",
+  "You can actually teach yourself to care less, by understanding something called the spotlight effect.",
+  "It's a bias where you overestimate how much other people notice your appearance or your actions, because you're the one living inside your own thoughts and feelings.",
+  "In one study at Cornell, students had to walk into a room wearing an embarrassing Barry Manilow t-shirt.",
+  "They guessed about half the room would notice. Only about a quarter actually did.",
+  "The reality is, most people are focused on themselves, just like you are.",
+  "But I'd be lying if I said I don't care what people think of me.",
+  "Of course I do, honestly to a bigger degree than I'd like to admit.",
+  "But I think that might be the point. You care, and you do the thing anyways.",
+  "You don't have to stop caring. You just have to stop letting it decide for you."
+ ],
+ "overlays": [
+  {
+   "line_has": "spotlight effect",
+   "word": "spotlight",
+   "kind": "pop",
+   "file": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Yap Kits/Photos/spotlight stage.jpg",
+   "w": 600,
+   "hold": 2.2
+  },
+  {
+   "line_has": "Barry Manilow",
+   "word": "Manilow",
+   "kind": "pop",
+   "file": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Yap Kits/Photos/Barry Manilow.jpg",
+   "w": 480,
+   "hold": 2.0
+  },
+  {
+   "line_has": "guessed about half",
+   "word": "half",
+   "kind": "pop",
+   "file": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Yap Kits/Photos/card spotlight study.png",
+   "w": 640,
+   "hold": 3.0
+  },
+  {
+   "line_has": "focused on themselves",
+   "word": "themselves",
+   "kind": "pop",
+   "file": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Yap Kits/Photos/people on phones.jpg",
+   "w": 600,
+   "hold": 2.0
+  }
+ ]
+}

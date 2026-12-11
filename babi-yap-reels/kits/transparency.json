@@ -1,0 +1,78 @@
+{
+ "id": "transparency",
+ "project": "Yap Kit - Illusion of Transparency",
+ "title": "Nobody can see how nervous you are (illusion of transparency)",
+ "header": "Can people actually tell when you're nervous?",
+ "header_until": 7,
+ "caption": "Nervous: something you feel a lot more than anyone else can see.",
+ "song": {
+  "file": "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/Hand Covers Bruise (HD) - From the Soundtrack to _The Social Network_ 4.mp3",
+  "in": 6.14,
+  "match": [
+   "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/Hand Covers Bruise (HD) - From the Soundtrack to _The Social Network_ 4.mp3",
+   6.14,
+   -11
+  ]
+ },
+ "yellow": [
+  "nervous",
+  "sunday",
+  "illusion",
+  "transparency",
+  "inside",
+  "outside",
+  "lies",
+  "speaking",
+  "calmer",
+  "advantage",
+  "promise"
+ ],
+ "lines": [
+  "You know when you're nervous, like really nervous, and you're convinced everyone can see it?",
+  "Your face, your voice, your hands?",
+  "That's me every single Sunday right before run club starts, especially when I have to talk in front of everyone.",
+  "And it turns out there's a name for this. It's called the illusion of transparency.",
+  "Basically, because you feel your nerves so intensely on the inside, you assume they're leaking out on the outside, when really people can only see a tiny bit of it.",
+  "In one study at Cornell, people told lies in front of a group and then guessed how many people caught them.",
+  "They consistently thought way more people saw through them than actually did.",
+  "And what I find so fascinating is a follow-up study on public speaking.",
+  "Right before a speech, one group was told about this exact illusion, and that group felt calmer and rated their own speeches better.",
+  "So you just learned about it too, which means you get the same advantage.",
+  "Now, I'd be lying if I said knowing this makes the nerves go away. It doesn't. I still get nervous every single Sunday.",
+  "But you feel way more nervous than you look. I promise."
+ ],
+ "overlays": [
+  {
+   "line_has": "talk in front of everyone",
+   "word": "talk",
+   "kind": "broll",
+   "clip": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Nov 29 Charity Run/Clips/NEW/IMG_3887.MOV",
+   "src": 1.5,
+   "dur": 2.6
+  },
+  {
+   "line_has": "leaking out on the outside",
+   "word": "leaking",
+   "kind": "pop",
+   "file": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Yap Kits/Photos/iceberg labelled.jpg",
+   "w": 600,
+   "hold": 2.6
+  },
+  {
+   "line_has": "told lies",
+   "word": "lies",
+   "kind": "pop",
+   "file": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Yap Kits/Photos/polygraph.jpg",
+   "w": 600,
+   "hold": 2.0
+  },
+  {
+   "line_has": "public speaking",
+   "word": "speaking",
+   "kind": "pop",
+   "file": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Yap Kits/Photos/podium speech.jpg",
+   "w": 600,
+   "hold": 2.0
+  }
+ ]
+}

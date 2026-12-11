@@ -1,0 +1,30 @@
+{
+ "final": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Exports/Yaps/Dec 2026/Dec 9 Liking Gap V1 copy.mp4",
+ "out": "<scratch>/out/Dec 9 Liking Gap TRIAL 2.mp4",
+ "dur": 43.2,
+ "zoom": 1.0,
+ "zoom_cy": 0.5,
+ "grade": "cool",
+ "extend_frames": 11,
+ "header": {
+  "old": [
+   "Why I talk to random",
+   "strangers every day"
+  ],
+  "new": [
+   "Why I talk to random",
+   "strangers every single day"
+  ],
+  "plate_from": 9
+ },
+ "audio": {
+  "dialogue": "<scratch>/liking-gap/dialogue.wav",
+  "pops_from_final": true,
+  "song": "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/Sparky Deathcap - September (Instrumental) 4.mp3",
+  "song_in": null,
+  "ref_song": "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/Loser - Tame Impala (Instrumental).mp3",
+  "ref_in": 0.38,
+  "ref_db": -12,
+  "song_trim_db": -1.3
+ }
+}

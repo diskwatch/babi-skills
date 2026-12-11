@@ -1,0 +1,20 @@
+{
+ "final": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Exports/Yaps/Dec 2026/Dec 9 First Run Club V1.mp4",
+ "out": "<scratch>/out/Dec 9 First Run Club TRIAL 2.mp4",
+ "dur": 38.466667,
+ "zoom": 1.03,
+ "zoom_cy": 0.5,
+ "grade": "cool",
+ "extend_frames": 12,
+ "header": null,
+ "audio": {
+  "dialogue": "<scratch>/first-run/dialogue.wav",
+  "pops_from_final": true,
+  "song": "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/Every Living Breathing Moment - Grant Steller (Piano Cover).mp3",
+  "song_in": null,
+  "ref_song": "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/Hand Covers Bruise (HD) - From the Soundtrack to _The Social Network_ 4.mp3",
+  "ref_in": 6.14,
+  "ref_db": -11,
+  "song_trim_db": -2.0
+ }
+}

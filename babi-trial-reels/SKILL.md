@@ -62,8 +62,35 @@ Save the output as `~/Downloads/<Event> TRIALS.fcpxml`, plus a copy in the event
 
 Report back with a table of old → new header per reel, the caption nudge and length change, and the songs. Flag any reel without a header.
 
+## From his finished MP4s, no Final Cut (yap reels, Babi 2026-12-11: "two trial reel versions of each… change the caption a little bit, change the song on some of them, and maybe edit something small")
+Use this when only his exported MP4s hold the final edit (he added B-roll after his last XML export) or Final Cut's save sheet
+can't be driven (computer use refuses to click Save on Final Cut's Export XML / Share sheets: it can't verify the target).
+Output goes next to the finals: `Exports/<Category>/<Mon YYYY>/Trial Reels/<Mon D Title> TRIAL 1|2.mp4` + `README.md` (changes + new post captions).
+Yaps are seated to-camera reels but **keep a song** (he asked for song swaps; his yaps all have one): TRIAL 1 keeps his song,
+TRIAL 2 gets a different one.
+```bash
+T=~/.claude/babi-skills/babi-trial-reels/scripts; P=~/.claude/whisper-venv/bin/python
+# 1. dialogue without the song: rebuilt from the source clips of his last XML export, each piece placed by cross-correlation
+$P -I $T/rebuild_audio.py <his export Info.fcpxml> "<project>" <final.mp4> <his song.mp3> <song in s> <scratch>/<id>
+#    check it word for word: transcribe <scratch>/<id>/dialogue.wav and diff against the final's transcript (all 5 matched, Dec 11)
+# 2. one job per trial (examples/yap-dec9-*-trial1|2.json), then
+$P -I $T/build_trial.py <job.json>
+```
+- **TRIAL 1:** his exact mix; 1.04 punch-in (`zoom_cy` 0.45 keeps the header), `grade: warm`, +6–10 frames (last frame held, audio fades over 0.4 s).
+- **TRIAL 2:** rebuilt dialogue + a new song from `Songs/STORYTELLING/` (start past the intro), `grade: cool`, +4–12 frames,
+  and the **header reworded in place** (`header_patch.py`): the old header is painted out with a clean plate of the wall (median
+  of later talking-head frames) and redrawn in Helvetica Neue Bold with outline + shadow, calibrated on the old text (re-rendering
+  the old wording matches his to the pixel). Only where the header sits over the talking head; if it runs over B-roll (First
+  Run Club, Social Anxiety) keep the header and use a 1.03 punch-in instead.
+- **Song level:** match his song in the dialogue gaps, not by file loudness: matching file RMS came out 1.3–2.2 dB hot on all
+  five (Dec 11), so measure music-in-gaps on his final vs the trial and trim (`song_trim_db`).
+- His yap finals have no detectable pop sounds (matched filter < 0.35), so TRIAL 2 has none either.
+- Rewording examples (Dec 11): "…2 seconds after hearing it" → "…after they say it"; "…strangers every day" → "…every single
+  day"; "How much money I actually make with social media..." → "How much money I really make from social media...".
+
 ## Updating this skill
 Same repo as the other Babi skills (see babi-storytelling's "Updating this skill"). Add the lesson with numbers and which reel it came from, add a changelog line, then commit and push.
 
 ## Changelog
 - 2026-11-30 v0.1: from the 12 Laurier trial reels. Header rewording, caption nudge, ±4–12 f end change, music off except walk-and-talk (new song). Vlogs may reorder, drop clips or swap B-roll. Babi approved the whole Laurier batch.
+- 2026-12-11 v0.2: trial reels straight from finished MP4s (yap reels): dialogue rebuilt from source for song swaps, header reworded in place, punch-in/grade/length; songs kept on yaps (Babi asked).

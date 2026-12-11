@@ -1,0 +1,32 @@
+{
+ "final": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Exports/Yaps/Dec 2026/Dec 9 Forgetting Names V1.mp4",
+ "out": "<scratch>/out/Dec 9 Forgetting Names TRIAL 2.mp4",
+ "dur": 48.166667,
+ "zoom": 1.0,
+ "zoom_cy": 0.5,
+ "grade": "cool",
+ "extend_frames": 5,
+ "header": {
+  "old": [
+   "Why you forget someone's",
+   "name 2 seconds after",
+   "hearing it"
+  ],
+  "new": [
+   "Why you forget someone's",
+   "name 2 seconds after",
+   "they say it"
+  ],
+  "plate_from": 12
+ },
+ "audio": {
+  "dialogue": "<scratch>/names/dialogue.wav",
+  "pops_from_final": true,
+  "song": "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/Champagne Coast (Piano).mp3",
+  "song_in": null,
+  "ref_song": "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/Harry Nilsson - One [ Instrumental Official ].mp3",
+  "ref_in": 1.03,
+  "ref_db": -16,
+  "song_trim_db": -1.6
+ }
+}

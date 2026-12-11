@@ -1,0 +1,86 @@
+{
+ "id": "mere-exposure",
+ "project": "Yap Kit - Mere Exposure",
+ "title": "Why the regulars at run club become friends (mere exposure effect)",
+ "header": "Why the regulars at my run club become friends",
+ "header_until": 7,
+ "caption": "Familiar: the stranger you've seen every Sunday for a month. Comment “Sunday” and I'll send you the details for Golden Run Group in Oakville.",
+ "song": {
+  "file": "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/Every Living Breathing Moment - Grant Steller (Piano Cover).mp3",
+  "in": 7.2,
+  "match": [
+   "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/Hand Covers Bruise (HD) - From the Soundtrack to _The Social Network_ 4.mp3",
+   6.14,
+   -11
+  ]
+ },
+ "yellow": [
+  "gym",
+  "sunday",
+  "friends",
+  "showing",
+  "mere",
+  "exposure",
+  "effect",
+  "familiar",
+  "four",
+  "most",
+  "back"
+ ],
+ "lines": [
+  "You know when you see the same person at the gym every week, you've never said a word to each other, but somehow you kind of like them?",
+  "Well, that's basically my whole run club.",
+  "Every Sunday it's the same faces showing up, and two of my regulars literally met at Golden Run Group and now they're friends.",
+  "And it's not because they had some amazing first conversation. It's because they kept showing up.",
+  "Psychologists actually have a name for this. It's called the mere exposure effect.",
+  "Basically, the more familiar something is to your brain, the safer it feels, and the safer it feels, the more you tend to like it.",
+  "And it works on people too.",
+  "In one study, researchers had four women sit in on a university class a different number of times, without ever talking to anyone.",
+  "At the end of the term, students rated the women who showed up the most as the most likeable.",
+  "They didn't do anything. They literally just showed up more.",
+  "So if you're new somewhere, a run club, a gym, a class, the move is to go back. Same day, same time.",
+  "You don't have to be the most interesting person there. You just have to be the one who keeps coming back."
+ ],
+ "overlays": [
+  {
+   "line_has": "at the gym every week",
+   "word": "gym",
+   "kind": "pop",
+   "file": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Yap Kits/Photos/gym treadmills.jpg",
+   "w": 600,
+   "hold": 2.0
+  },
+  {
+   "line_has": "my whole run club",
+   "word": "whole",
+   "kind": "broll",
+   "clip": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Nov 22 Sunday Run/IMG_1052.MOV",
+   "src": 3.0,
+   "dur": 2.4
+  },
+  {
+   "line_has": "same faces showing up",
+   "word": "faces",
+   "kind": "broll",
+   "clip": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Nov 22 Sunday Run/IMG_1059.MOV",
+   "src": 10.0,
+   "dur": 2.6
+  },
+  {
+   "line_has": "mere exposure effect",
+   "word": "mere",
+   "kind": "pop",
+   "file": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Yap Kits/Photos/card mere exposure.png",
+   "w": 640,
+   "hold": 2.6
+  },
+  {
+   "line_has": "university class",
+   "word": "university",
+   "kind": "pop",
+   "file": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Yap Kits/Photos/lecture hall.jpg",
+   "w": 600,
+   "hold": 2.2
+  }
+ ]
+}

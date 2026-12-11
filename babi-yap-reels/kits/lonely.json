@@ -1,0 +1,84 @@
+{
+ "id": "lonely",
+ "project": "Yap Kit - Lonely After Moving Home",
+ "title": "I felt so lonely after moving home",
+ "header": "Moving home after university was lonelier than I thought",
+ "header_until": 7,
+ "caption": "Lonely: not proof you're unlikable, just a sign you haven't found your room yet.",
+ "song": {
+  "file": "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/Harry Nilsson - One [ Instrumental Official ].mp3",
+  "in": 1.03,
+  "match": [
+   "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/Hand Covers Bruise (HD) - From the Soundtrack to _The Social Network_ 4.mp3",
+   6.14,
+   -11
+  ]
+ },
+ "yellow": [
+  "lonely",
+  "journal",
+  "oakville",
+  "cottage",
+  "toronto",
+  "three",
+  "hamilton",
+  "age",
+  "rooms",
+  "room"
+ ],
+ "lines": [
+  "In October, I wrote four words in my journal: I feel so lonely.",
+  "I'd just finished university, the summer was over, and I was back home in Oakville.",
+  "My hometown friends were away at a cottage for the weekend.",
+  "The other group was going out in Toronto until three in the morning, which just isn't my thing.",
+  "There was a run club here, but everyone was older and already had their groups.",
+  "Or at least that's what I told myself.",
+  "So the next morning, I went to a run club in Hamilton, and it was full of people my age.",
+  "I felt amazing for the whole day after.",
+  "And that's when it clicked for me. I wasn't broken. I was just in the wrong rooms.",
+  "Two weeks later, I hosted my first run club in Oakville.",
+  "If you feel lonely right now, it might not be you. It might just be the room."
+ ],
+ "overlays": [
+  {
+   "line_has": "journal",
+   "word": "journal",
+   "kind": "pop",
+   "file": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Yap Kits/Photos/journal page.jpg",
+   "w": 460,
+   "hold": 2.2
+  },
+  {
+   "line_has": "cottage",
+   "word": "cottage",
+   "kind": "pop",
+   "file": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Yap Kits/Photos/cottage dock.jpg",
+   "w": 480,
+   "hold": 1.8
+  },
+  {
+   "line_has": "Toronto",
+   "word": "Toronto",
+   "kind": "pop",
+   "file": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Yap Kits/Photos/Toronto at night.jpg",
+   "w": 620,
+   "hold": 2.0
+  },
+  {
+   "line_has": "run club in Hamilton",
+   "word": "Hamilton",
+   "kind": "broll",
+   "clip": "/Volumes/Babi's 2TB/Babiontherun/S26/Media/Vlogs/Oct 3 Sat Hamilton Run/IMG_6249.MOV",
+   "src": 3.0,
+   "dur": 3.0
+  },
+  {
+   "line_has": "hosted my first run club",
+   "word": "hosted",
+   "kind": "broll",
+   "clip": "/Volumes/Babi's 2TB/Babiontherun/S26/Media/Vlogs/Oct 4 Morning Coronation failed run club/IMG_5057.MOV",
+   "src": 6.9,
+   "dur": 2.5
+  }
+ ]
+}

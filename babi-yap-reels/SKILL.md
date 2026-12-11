@@ -1,0 +1,100 @@
+---
+name: babi-yap-reels
+description: Ariel ("Babi") playbook for "yap" reels in the style of creator Bitter (@bitterbuilds) — one tripod talking head at home with a relatable "you" hook or a dated confession, one named psychology concept, proof from his own life (run club), a kind one-breath closer. Covers writing and updating the scripts in his BABI CONTENT MASTERDOC (Google Doc), filming notes, the cut (last clean take, keep mini pauses), the sentence-case header, karaoke captions, photo squares vs full-screen B-roll of himself, the song, and PRE-BUILT KITS so a new talking head becomes a finished Final Cut project with one command. Use for "yap reel", "Bitter style", "talking head about a psychology concept", "script me a reel like Bitter", "pre-make the XML", new takes of a masterdoc script, or learning from his yap exports. For promos/CTAs use babi-simple-reels; for teaching with numbers or a whiteboard use babi-knowledge-reels; for trial versions of finished yaps use babi-trial-reels.
+---
+
+# Babi yap reels (Bitter-style talking heads)
+
+Read `~/.claude/babi-skills/shared/SETTINGS.md` › Core rules first. Everything below comes from the five yap reels Babi
+filmed on Dec 9 2026 and finished himself (exports: `Babi's 2TB/Babiontherun/Fall26/Exports/Yaps/Dec 2026/`), measured
+against the scripts in his masterdoc and the XMLs Field Producer gave him (shoot `yap-dec9`).
+
+## The gold set (Dec 9 2026, his finals)
+
+| Reel | Length | Header (on screen) | Visuals he kept | Song (FCP level) |
+|---|---|---|---|---|
+| Forgetting Names (next-in-line effect) | 48 s | "Why you forget someone's name 2 seconds after hearing it" (0–9 s) | name tag, diagram, 2× full-screen run club crowd, brain, handshake; last 12 s clean | Harry Nilsson, One (instr.) −16 dB |
+| Social Anxiety (no concept) | 65 s | "Can you solve SOCIAL ANXIETY" (0–7 s) | only his own footage, full screen: Stay Golden mural, Laurier selfie, run club crowd, city run, Oakville crowd | Hand Covers Bruise −11 dB |
+| First Run Club | 38 s | "No one showed up to my first Oakville RC" (whole reel) | his own footage only: dark car selfie, dark Coronation Park, Nov 29 charity crowd (~11 s of 38) | Hand Covers Bruise −11 dB |
+| Online Money (survivorship bias) | 63 s | "How much money I actually make with social media..." (0–8 s) | 2 in 63 s: Instagram profile screenshot, survivorship-bias plane; last 30 s clean | In This Shirt −21 dB |
+| Liking Gap | 43 s | "Why I talk to random strangers every day" (0–6 s) | 5 photo squares (overthinking, barista, chart, two smiling, bench talk); last 12 s clean | Tame Impala, Loser (instr.) −12 dB |
+
+## Writing the script (and the masterdoc)
+The scripts live in the Google Doc **BABI CONTENT MASTERDOC** (id `1NfOz-6aAJKbpK6UJKUJl7hAHVd69Eom91-uCFpbFcrQ`; Tab 1 =
+Bitter scripts, "Jadyn Breakdown" tab holds the 20 psych reels). The Drive connector can read it but **cannot edit it**
+(file not made by the connector). Edit it with the Apps Script project "Untitled project" in his Drive
+(script.google.com, already authorised for Google Docs only): put a function in the editor (monaco `setValue`), run it,
+read the log. Heading-bounded section replacement worked for 9 sections in one run (Dec 11). Mark filmed scripts ✅ with the
+**as-filmed words** (from the transcript of his final, not the draft) and pre-built ones ⭐.
+
+Rules from what he actually said on camera vs the drafts:
+1. **Length 38–65 s, median 48 s.** He talks ~3.8 words/s once pauses are cut (3.3–4.1): 145–255 spoken words.
+2. **No timer, no challenge.** None of the five used one (the 40-names and 60-seconds-with-strangers challenges were never filmed).
+   Real dates, places and numbers carry it: "On October 18th, 2026", "Coronation Park", "over 80 people", "just over 10,000
+   followers", "a couple hundred dollars a month". Keep the timer for an Unprompted-style series only.
+3. **Openers:** a "you" question about a feeling everyone knows ("You know when you meet someone and they say 'hey, my name is
+   Sarah,' and two seconds later it's completely gone?"), or a dated confession ("When I was in my third year of university…").
+   He added a pre-hook himself on the money reel: "This might make some people uncomfortable, but…".
+4. **Concept early, then his proof.** Names the concept by ~6 s, then "For reference, I run a run club every single Sunday…" —
+   he moved the run club line after the concept while filming. Then "what I find fascinating…" (Bitter's pivot, he kept it).
+5. **Keep his live admissions:** "I'm literally looking down as I'm saying this", "I can't believe I'm saying this", "if I'm
+   being honest". He adds them on camera; leave them in the cut.
+6. **Closers are one breath and kind:** "Forgetting a name isn't awkward. Avoiding somebody because you forgot is." /
+   "You make it exist first, make it good later." / "I just no longer let that fear make the decision for me." He may add a
+   sign-off ("We're just getting started. I'll see you later"): keep it.
+7. **No joke on-screen text.** None of the drafts' "On-screen text" lines ("rent: $0. dignity: negotiable") were used. The
+   on-screen plan is one header + 2–6 visuals (below).
+8. Check every study claim and visual. His names-reel diagram is titled "Serial Position Effect" (a different effect): flag
+   such mismatches before he posts.
+
+## The edit
+- **Cut:** Field Producer `takes` decision, last clean take per line (babi-simple-reels rules), `min_pause` 0.5 (cut full
+  silences, keep mini pauses — his ask), dialogue 0 dB.
+- **Header:** white Helvetica Neue Bold 36 with the black outline (core rule 4), 2–3 lines at the top, **sentence case**, a
+  setup or question, never the payoff. On screen **0–7 s** (he cut 4 of 5 to 6–9 s, ending where the first visual or the concept
+  lands); whole reel only when it names the story ("No one showed up to my first Oakville RC"). His rewrites of mine:
+  "Nobody showed up to my first run club..." → "No one showed up to my first Oakville RC"; "What actually helped my social
+  anxiety" → "Can you solve SOCIAL ANXIETY" (caps on the topic); "How much money I actually make from 10k followers" → "How much
+  money I actually make with social media...".
+- **Captions:** karaoke (2–3 words, white, spoken word yellow) on the chest; they drop under a square while it's up.
+- **Visuals: 2–6 per reel, all in the first ~60%; the closing third stays on his face.**
+  - Internet photos, diagrams, screenshots → a **square/photo on the chest** (w 480–640, centre y ≈ 1280), 1.5–3 s, landing on the
+    word that names it (name tag on "Sarah", chart on "liking gap", Instagram profile on "10,000 followers"). Licence + source in
+    the event's `Photos/photo_sources.json` (Openverse API: `api.openverse.org/v1/images/?q=…&license=cc0,pdm,by,by-sa`; on this
+    Mac Python needs `SSL_CERT_FILE` = the whisper venv's certifi bundle). A simple PIL card (study numbers, a curve) is fine.
+  - His **own footage only full screen**, 2–3 s, only on a line that names a place, a time or a crowd ("standing in Coronation
+    Park", "over 80 people", "every single Sunday", "a run club in Hamilton").
+  - **He deleted:** every square of his own footage (9 squares across Round 2), photos of places only named (Harvard, Yale), a
+    light bulb, "nice to meet you" card, and B-roll of himself the words didn't name (the money reel went from 8 visuals to 2).
+- **Song:** one emotional instrumental under the whole reel from the first frame (Hand Covers Bruise ×3, Harry Nilsson One,
+  Tame Impala Loser, In This Shirt — all in `Songs/STORYTELLING/Jack Style/`), about −11 to −16 dB in Final Cut. Vary across
+  a batch. Pops: his finals have no audible pop sounds; don't rely on them.
+
+## Pre-built kits (do the thinking before he films)
+A kit = `kits/<id>.json`: script lines, header, song (+ level matched to Hand Covers Bruise at −11 dB), yellow words, and
+visuals anchored to words (`line_has` + `word`). Kits live in this skill; the shoot is `yap-kits`
+(`Babi's 2TB/…/Media/Vlogs/Yap Kits/`: `Photos/`, `XML/`, `Ready/`, `_pipeline/decisions/`).
+
+```bash
+FP=~/.claude/whisper-venv/bin/python; K=~/.claude/babi-skills/babi-yap-reels
+# once per kit, before filming: a robot-voice placeholder take, so the whole edit exists and can be checked
+python3 $K/scripts/yap_kit.py placeholder $K/kits/<id>.json "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Yap Kits"
+cd ~/Code/Claude\ Projects/field-producer && $FP -m fp watch yap-kits --once
+# when his takes arrive (AirDrop → the event's _Drop, then the same watch --once):
+$FP $K/scripts/yap_kit.py decide $K/kits/<id>.json yap-kits <his clip names…>   # last clean take per line, visuals attached
+$FP -m fp build yap-kits "/Volumes/Babi's 2TB/Babiontherun/Fall26/Media/Vlogs/Yap Kits/_pipeline/decisions/<id>.json"
+```
+`decide` prints one row per script line (match ratio, clip, in–out) and `MISSING` for lines he didn't say. Then only judgment
+is left: read the transcript for lines he added off-script (add them as lines), drop the MISSING ones, re-check 6–8 frames.
+Rename the project to "<Mon D> <Title> V1" before sending (the kit name is "Yap Kit - …").
+
+Kits built Dec 11 2026 (placeholder edits in `Yap Kits/XML/`, previews in `Yap Kits/Ready/`): `spotlight` (Script 6),
+`lonely` (Script 16), `mere-exposure` (Psych Reel 2), `transparency` (Psych Reel 6).
+
+## Updating this skill
+Pull first (`git -C ~/.claude/babi-skills pull`). When he exports a finished yap: transcribe it (`fp.transcribe`, medium.en),
+1 fps strip, compare to the decision/kit; write the measured lesson here with the reel name and date, update the masterdoc
+section (as-filmed ✅), add a changelog line, commit and push.
+
+## Changelog
+- 2026-12-11 v0.1: from the five Dec 9 yap reels (his finals vs drafts and my Round 2), the masterdoc update, and the first four kits.

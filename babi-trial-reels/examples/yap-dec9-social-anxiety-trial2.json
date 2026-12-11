@@ -1,0 +1,20 @@
+{
+ "final": "/Volumes/Babi's 2TB/Babiontherun/Fall26/Exports/Yaps/Dec 2026/Dec 9 Social Anxiety V1.mp4",
+ "out": "<scratch>/out/Dec 9 Social Anxiety TRIAL 2.mp4",
+ "dur": 64.933333,
+ "zoom": 1.03,
+ "zoom_cy": 0.5,
+ "grade": "cool",
+ "extend_frames": 4,
+ "header": null,
+ "audio": {
+  "dialogue": "<scratch>/social-anxiety/dialogue.wav",
+  "pops_from_final": true,
+  "song": "/Volumes/Babi's 2TB/Songs/STORYTELLING/INSTRUMENTAL _ Pluto Projector - Rex Orange County 4.mp3",
+  "song_in": 12,
+  "ref_song": "/Volumes/Babi's 2TB/Songs/STORYTELLING/Jack Style/Hand Covers Bruise (HD) - From the Soundtrack to _The Social Network_ 4.mp3",
+  "ref_in": 6.14,
+  "ref_db": -11,
+  "song_trim_db": -1.8
+ }
+}
