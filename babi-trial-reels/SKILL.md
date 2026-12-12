@@ -88,9 +88,17 @@ $P -I $T/build_trial.py <job.json>
 - Rewording examples (Dec 11): "…2 seconds after hearing it" → "…after they say it"; "…strangers every day" → "…every single
   day"; "How much money I actually make with social media..." → "How much money I really make from social media...".
 
+## Bigger trial cuts (Babi, 2026-12-12, car talking heads: "should be edited quite differently… exclude a part of a clip and make sure it still makes sense")
+When he asks for this, go past the light changes. First used on four reels, his verdict is pending:
+- **Drop one part and read the remaining script aloud:** Franklin opens on "Let's say you wanted somebody to like you more" (intro gone, the effect is named later);
+  Zeigarnik loses the open/closed loops aside, "resulting in a state…" and "I'm 21…"; Better Place loses "my little piece… my platform".
+- **Or open on a different line:** Prophecy starts on "I hear people every single day…", Better Place on "There was a guy who just walked by…".
+- Plus a reworded header, a different song (from ones he already uses), different photos, new punch-ins (1.06-1.18) and captions ~30 px lower.
+
 ## Updating this skill
 Same repo as the other Babi skills (see babi-storytelling's "Updating this skill"). Add the lesson with numbers and which reel it came from, add a changelog line, then commit and push.
 
 ## Changelog
 - 2026-11-30 v0.1: from the 12 Laurier trial reels. Header rewording, caption nudge, ±4–12 f end change, music off except walk-and-talk (new song). Vlogs may reorder, drop clips or swap B-roll. Babi approved the whole Laurier batch.
 - 2026-12-11 v0.2: trial reels straight from finished MP4s (yap reels): dialogue rebuilt from source for song swaps, header reworded in place, punch-in/grade/length; songs kept on yaps (Babi asked).
+- 2026-12-12 v0.3: bigger trial cuts for talking heads (drop a part, new opening line, new photos and song).

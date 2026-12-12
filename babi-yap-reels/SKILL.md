@@ -102,6 +102,16 @@ cut it up for the ones with multiple clips". His notes on V1:
 - Song: use any of the T7/4TB `Songs/` folders (he: "should be connected with all the songs"), not only Jack Style.
 - Car selfie framing: captions `cap_ty` −3.5 (y ≈ 1515); the close-up hook clip sits low, check it.
 
+**His re-edit of the car reels (Dec 12, V2 -> his export) and what he asked for next:**
+- **Photos go ABOVE his head, not on the chest.** He deleted 4 of my 5 chest photos and moved the one he kept (Zeigarnik) to Position y 25.7
+  (centre y ~466, 420 px). Size each photo to the gap between the 250 px band and his hat (about 270 px tall when he is close).
+- **Captions never move for a photo** ("in case I want to delete the photos, I don't have to redo the captions"): one height for the whole reel
+  (`0 -288` + `0 -3.5`). This replaces the `cap_ty_pop` drop above.
+- Header ends where the first photo lands (he cut Zeigarnik 7.0 -> 5.9 s).
+- He trims 1-4 s more than my V2: 0.4-0.6 s of silence at line heads, "Wrong" down to 0.4 s, the "like..." before a quote.
+- Songs: he replaced all three of my picks with In This Shirt (-14 / -18 dB) and Loser (-9 dB).
+- After he trims, rebuild every caption from the cut's own audio: leftovers ran over a second late, one line ("get outside") had none.
+
 ## Updating this skill
 Pull first (`git -C ~/.claude/babi-skills pull`). When he exports a finished yap: transcribe it (`fp.transcribe`, medium.en),
 1 fps strip, compare to the decision/kit; write the measured lesson here with the reel name and date, update the masterdoc
@@ -110,3 +120,4 @@ section (as-filmed ✅), add a changelog line, commit and push.
 ## Changelog
 - 2026-12-11 v0.1: from the five Dec 9 yap reels (his finals vs drafts and my Round 2), the masterdoc update, and the first four kits.
 - 2026-12-12 v0.2: car talking heads (Dec 12): photo squares with pops, one gag word, any song folder.
+- 2026-12-12 v0.3: his car-reel re-edit: photos above the head, captions at one fixed height, tighter line heads, his song swaps.
