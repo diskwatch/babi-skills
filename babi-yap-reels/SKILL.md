@@ -91,6 +91,17 @@ Rename the project to "<Mon D> <Title> V1" before sending (the kit name is "Yap 
 Kits built Dec 11 2026 (placeholder edits in `Yap Kits/XML/`, previews in `Yap Kits/Ready/`): `spotlight` (Script 6),
 `lonely` (Script 16), `mere-exposure` (Psych Reel 2), `transparency` (Psych Reel 6).
 
+## Car talking heads (Babi, Dec 12 2026, shoot `car-talks-dec12`)
+Selfie talking heads in the car before the gym, many one-sentence retakes. His brief: "small caption at the top, add captions,
+cut it up for the ones with multiple clips". His notes on V1:
+- **Photo squares WITH a pop sound** on the things he names ("add some photos like small squares like we usually do with sound
+  effects"), so the old "no audible pops" line doesn't hold here. 5 squares in a 56 s reel (person behind the concept, a simple
+  diagram card, literal photos), w ≈ 420 centred y ≈ 1330 in a car wide shot (higher covered his face when he leaned), captions
+  drop to `cap_ty_pop` −8.5 while one is up.
+- **A repeated gag word ("Wrong… wrong") → keep ONE, his better take, cut tight** right after the setup line.
+- Song: use any of the T7/4TB `Songs/` folders (he: "should be connected with all the songs"), not only Jack Style.
+- Car selfie framing: captions `cap_ty` −3.5 (y ≈ 1515); the close-up hook clip sits low, check it.
+
 ## Updating this skill
 Pull first (`git -C ~/.claude/babi-skills pull`). When he exports a finished yap: transcribe it (`fp.transcribe`, medium.en),
 1 fps strip, compare to the decision/kit; write the measured lesson here with the reel name and date, update the masterdoc
@@ -98,3 +109,4 @@ section (as-filmed ✅), add a changelog line, commit and push.
 
 ## Changelog
 - 2026-12-11 v0.1: from the five Dec 9 yap reels (his finals vs drafts and my Round 2), the masterdoc update, and the first four kits.
+- 2026-12-12 v0.2: car talking heads (Dec 12): photo squares with pops, one gag word, any song folder.
