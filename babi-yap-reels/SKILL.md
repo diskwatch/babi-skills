@@ -147,12 +147,27 @@ reel (instagram.com/reel/Df0X9jotRrr, 34 s, 4.9M views) and built with `fp build
   Collins captions for his talking/vlog reels unless he asks for karaoke. Unclear words: re-transcribe the RAW clip yourself
   ("8 am on a Sunday" had come out as "Hey there, I'm on a Sunday").
 
+- **Dec 13 four psych reels (transparency, bystander, conformity, peak-end), Babi on V1: "not even close to being ready to post…
+  after you edit, I should be ready to post them."** What was wrong and the rule now:
+  - **Repeated lines.** Whisper on a whole line (or the whole preview) MERGES retakes, so "when people thought they were the only
+    ones hearing the intercom" said twice read as once. Before calling a cut done, transcribe EVERY spine piece on its own:
+    `~/.claude/whisper-venv/bin/python scripts/xml_pieces.py <xml>` (field-producer repo). Any repeat, blank or "Thank you." piece is
+    a retake fragment: move that line's in/out past it.
+  - **Header pictures: one lane each** (8/9/10). Three icons on one lane at the same time import as ONE picture in Final Cut.
+  - **Photos (and captions) split at every cut**, each part connected to its own piece (`attach_span` in fp/story.py). One photo hung
+    off one piece and running across cuts left holes in his timeline. `scripts/xml_check.py <xml>` must say gaps none, overlaps none,
+    past-piece 0.
+  - **About twice the photos: a new one every ~2 s** (21-29 in 38-54 s), from the FIRST word, over the hook too, while the caps header
+    + 3 icons stay up for the hook lines (`header.until_line`: last hook line). Photo on the noun; Collins's 3-5 s is too slow for him.
+  - The phone preview hid all three problems: check the XML, not the preview.
+
 ## Updating this skill
 Pull first (`git -C ~/.claude/babi-skills pull`). When he exports a finished yap: transcribe it (`fp.transcribe`, medium.en),
 1 fps strip, compare to the decision/kit; write the measured lesson here with the reel name and date, update the masterdoc
 section (as-filmed ✅), add a changelog line, commit and push.
 
 ## Changelog
+- 2026-12-13 v0.7: Dec 13 psych reels: per-piece retake check, icons on 3 lanes, photos split at cuts, ~2x photos from the first word.
 - 2026-12-13 v0.6: Tony Is Coming: Collins captions are his default caption look; check unclear words on the raw clip.
 - 2026-12-11 v0.1: from the five Dec 9 yap reels (his finals vs drafts and my Round 2), the masterdoc update, and the first four kits.
 - 2026-12-12 v0.2: car talking heads (Dec 12): photo squares with pops, one gag word, any song folder.
