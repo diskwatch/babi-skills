@@ -141,12 +141,19 @@ reel (instagram.com/reel/Df0X9jotRrr, 34 s, 4.9M views) and built with `fp build
     that don't carry the point.
   - Photos on the noun (reviewer) stayed; he only re-timed them to his tighter cuts.
 
+- **Dec 13 Tony Is Coming (run vlog with dialogue):** Babi asked for captions "in the middle, nice and visible"; my big karaoke
+  captions (62 pt, yellow word, outline) were "not the caption I was looking for at all". He wanted the Collins captions:
+  small lowercase white phrases (Bold 28, soft shadow, no outline, no karaoke), here at Position 0 0 (y 960). Default to
+  Collins captions for his talking/vlog reels unless he asks for karaoke. Unclear words: re-transcribe the RAW clip yourself
+  ("8 am on a Sunday" had come out as "Hey there, I'm on a Sunday").
+
 ## Updating this skill
 Pull first (`git -C ~/.claude/babi-skills pull`). When he exports a finished yap: transcribe it (`fp.transcribe`, medium.en),
 1 fps strip, compare to the decision/kit; write the measured lesson here with the reel name and date, update the masterdoc
 section (as-filmed ✅), add a changelog line, commit and push.
 
 ## Changelog
+- 2026-12-13 v0.6: Tony Is Coming: Collins captions are his default caption look; check unclear words on the raw clip.
 - 2026-12-11 v0.1: from the five Dec 9 yap reels (his finals vs drafts and my Round 2), the masterdoc update, and the first four kits.
 - 2026-12-12 v0.2: car talking heads (Dec 12): photo squares with pops, one gag word, any song folder.
 - 2026-12-12 v0.3: his car-reel re-edit: photos above the head, captions at one fixed height, tighter line heads, his song swaps.
