@@ -160,6 +160,14 @@ reel (instagram.com/reel/Df0X9jotRrr, 34 s, 4.9M views) and built with `fp build
   - **About twice the photos: a new one every ~2 s** (21-29 in 38-54 s), from the FIRST word, over the hook too, while the caps header
     + 3 icons stay up for the hook lines (`header.until_line`: last hook line). Photo on the noun; Collins's 3-5 s is too slow for him.
   - The phone preview hid all three problems: check the XML, not the preview.
+  - **V2 round 2 (same day): "Shouldn't be seeing gaps like this… too many photos, switching too quickly… make them actually make
+    sense in the context of the video, not just the word."** The "gaps" were DEAD AIR inside pieces (flat waveform at clip heads): a
+    0.2 s tail of the previous take + up to 2 s of room tone, kept because the tail was "sound" and this bedroom's room tone sits at
+    -48..-57 dB. Builder now splits at -42 dB and drops stubs. Run `scripts/xml_deadair.py <xml>`: it must say clean.
+  - **Photos: one per IDEA, ~3-3.5 s each (13-17 in 38-53 s)**, chosen for what the sentence is about and held while he's on it
+    (a crowd for "in a crowd it stops feeling like your job", a thermometer for "slightly less cold"), not a new photo on every
+    noun. ~2 s switching was too fast. Still from the first word, no gaps.
+  - **A redo keeps the same file AND project names** (e.g. "Dec 13 Conformity V2") so he can Replace in Final Cut.
 
 ## Updating this skill
 Pull first (`git -C ~/.claude/babi-skills pull`). When he exports a finished yap: transcribe it (`fp.transcribe`, medium.en),
@@ -167,6 +175,7 @@ Pull first (`git -C ~/.claude/babi-skills pull`). When he exports a finished yap
 section (as-filmed ✅), add a changelog line, commit and push.
 
 ## Changelog
+- 2026-12-13 v0.8: dead air = stub + room tone (xml_deadair.py), one photo per idea ~3.3 s, same names on redo.
 - 2026-12-13 v0.7: Dec 13 psych reels: per-piece retake check, icons on 3 lanes, photos split at cuts, ~2x photos from the first word.
 - 2026-12-13 v0.6: Tony Is Coming: Collins captions are his default caption look; check unclear words on the raw clip.
 - 2026-12-11 v0.1: from the five Dec 9 yap reels (his finals vs drafts and my Round 2), the masterdoc update, and the first four kits.
