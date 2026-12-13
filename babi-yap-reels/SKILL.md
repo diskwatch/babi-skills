@@ -112,6 +112,27 @@ cut it up for the ones with multiple clips". His notes on V1:
 - Songs: he replaced all three of my picks with In This Shirt (-14 / -18 dB) and Loser (-9 dB).
 - After he trims, rebuild every caption from the cut's own audio: leftovers ran over a second late, one line ("get outside") had none.
 
+## Collins format (@collinsworks, Babi Dec 12 2026, shoot `collins-dec12`)
+Babi: "do it in the style that Colin has been doing his stuff in". Colin = William Collins, @collinsworks; the masterdoc has the
+full breakdown ("The @collinsworks Breakdown") and the Collins-style scripts (Reels 1-15, Psych Reel 1). Measured off his Pygmalion
+reel (instagram.com/reel/Df0X9jotRrr, 34 s, 4.9M views) and built with `fp build` (decision keys in brackets):
+- **Header:** the concept name in CAPS, one line, white Helvetica Neue Bold 36 (fit to 860 px) with the thin outline, centre y ≈ 500,
+  plus **3 small vintage cut-out pictures above it** (engravings, phrenology heads; 190 px tall at y ≈ 350, x 310/540/770). Off
+  when the first photo lands (`header: {caps, y, until_photo, icons}`). Collins's sits higher (y 420); ours drops below the 250 px band.
+- **Captions:** small lowercase white phrases, up to 4 words / 24 characters, no karaoke, no outline, soft shadow, one fixed height
+  just above the photo. FCP Helvetica Neue Bold 28 ("expectations of you" = 475 px, like his). Never end a chunk on the/a/of/in
+  (`caption_style: "collins"`, `cap_y`).
+- **Photos:** one on the chest at a time, **back to back to the last frame**, each landing at the START of the phrase that names it
+  and swapping every ~3-5 s (his: 9 in 34 s). Fixed height (his 395 px), centred, width from the aspect, ≤ 600. No pop sounds (none in
+  his reel) (`photos: [{line, word, file}]`, `photo_h`, `photo_top`). This overrides "last third on his face" for this format.
+- **Song:** his is Clavier, Every Living Breathing Moment = the Grant Steller piano cover in `Songs/STORYTELLING/Jack Style/`, from
+  7.81 s, bed ≈ 20 dB under the voice. We ran it ~16 dB under (−11 dB in FCP) since Babi always turns music up.
+- **Framing decides the height.** Wide bedroom shot (chin ≈ y 1000): captions y 1190, photo 1235-1605 at 370 px. A take that cuts
+  between close and wide (chin down to ≈ 1230): captions y 1320, photo 1362-1662 at 300 px.
+- Photos: Openverse + Wikimedia Commons (CC/PD only, logged to `Stills/photo_sources.json`); public-domain paintings work well for
+  concepts (Friedrich's Wanderer for "small self", Caravaggio's Narcissus, Mazzanti's Pinocchio for "I'd be lying").
+- Reviewer V2 lessons (both V1s scored 7/10): a 0.15-0.3 s breath of room tone after every line (`line_tail`, `lead`), photos on the noun not the phrase start, 0.6-0.8 s tail after the last word. Waiting on Babi: Dec 12 Small Self V2 (43 s), Conversational Narcissism V2 (67 s).
+
 ## Updating this skill
 Pull first (`git -C ~/.claude/babi-skills pull`). When he exports a finished yap: transcribe it (`fp.transcribe`, medium.en),
 1 fps strip, compare to the decision/kit; write the measured lesson here with the reel name and date, update the masterdoc
@@ -121,3 +142,4 @@ section (as-filmed ✅), add a changelog line, commit and push.
 - 2026-12-11 v0.1: from the five Dec 9 yap reels (his finals vs drafts and my Round 2), the masterdoc update, and the first four kits.
 - 2026-12-12 v0.2: car talking heads (Dec 12): photo squares with pops, one gag word, any song folder.
 - 2026-12-12 v0.3: his car-reel re-edit: photos above the head, captions at one fixed height, tighter line heads, his song swaps.
+- 2026-12-12 v0.4: Collins format (caps concept header + icons, small lowercase captions, back-to-back chest photos, piano bed).
