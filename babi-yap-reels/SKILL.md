@@ -116,8 +116,8 @@ cut it up for the ones with multiple clips". His notes on V1:
 Babi: "do it in the style that Colin has been doing his stuff in". Colin = William Collins, @collinsworks; the masterdoc has the
 full breakdown ("The @collinsworks Breakdown") and the Collins-style scripts (Reels 1-15, Psych Reel 1). Measured off his Pygmalion
 reel (instagram.com/reel/Df0X9jotRrr, 34 s, 4.9M views) and built with `fp build` (decision keys in brackets):
-- **Header:** the concept name in CAPS, one line, white Helvetica Neue Bold 36 (fit to 860 px) with the thin outline, centre y ≈ 500,
-  plus **3 small vintage cut-out pictures above it** (engravings, phrenology heads; 190 px tall at y ≈ 350, x 310/540/770). Off
+- **Header:** the concept name in CAPS, one line, white Helvetica Neue Bold 36 (fit to 860 px) with the thin outline, centre y ≈ 570,
+  plus **3 vintage cut-out pictures above it** (engravings, phrenology heads; ≈ 230 px tall, all the same scale, y ≈ 350, x 310/540/770). Off
   when the first photo lands (`header: {caps, y, until_photo, icons}`). Collins's sits higher (y 420); ours drops below the 250 px band.
 - **Captions:** small lowercase white phrases, up to 4 words / 24 characters, no karaoke, no outline, soft shadow, one fixed height
   just above the photo. FCP Helvetica Neue Bold 28 ("expectations of you" = 475 px, like his). Never end a chunk on the/a/of/in
@@ -131,7 +131,15 @@ reel (instagram.com/reel/Df0X9jotRrr, 34 s, 4.9M views) and built with `fp build
   between close and wide (chin down to ≈ 1230): captions y 1320, photo 1362-1662 at 300 px.
 - Photos: Openverse + Wikimedia Commons (CC/PD only, logged to `Stills/photo_sources.json`); public-domain paintings work well for
   concepts (Friedrich's Wanderer for "small self", Caravaggio's Narcissus, Mazzanti's Pinocchio for "I'd be lying").
-- Reviewer V2 lessons (both V1s scored 7/10): a 0.15-0.3 s breath of room tone after every line (`line_tail`, `lead`), photos on the noun not the phrase start, 0.6-0.8 s tail after the last word. Waiting on Babi: Dec 12 Small Self V2 (43 s), Conversational Narcissism V2 (67 s).
+- **Babi's re-edit of both V2s (Dec 12, `XML/Babi final`):** what he changed, measured.
+  - **Cut right at the sound.** Every line, the last one included: in ≤ 0.04 s before the first 10 ms frame above −42 dB, out ≤ 0.03 s
+    after the last ("there were still some dead silences"). The reviewer's 0.15-0.8 s breaths (`line_tail`, `lead`, end tail) were what he
+    removed: never add them. Use `tight_edges: true` (it reproduces his cuts within ~0.1 s per line). Narcissism 67 → 59 s, Small Self 43 → 40 s.
+  - **Header icons bigger** (≈ +20-34%, one scale for all three) and the caps header **71 px lower** so they don't sit on it; on Small Self
+    he deleted the caps header altogether. Chest photos: size and height untouched ("great").
+  - He dropped "I'd be lying if I said I'd never done that myself" and the "But" before "the problem is…": cut softeners and lead-in "But"s
+    that don't carry the point.
+  - Photos on the noun (reviewer) stayed; he only re-timed them to his tighter cuts.
 
 ## Updating this skill
 Pull first (`git -C ~/.claude/babi-skills pull`). When he exports a finished yap: transcribe it (`fp.transcribe`, medium.en),
@@ -142,4 +150,5 @@ section (as-filmed ✅), add a changelog line, commit and push.
 - 2026-12-11 v0.1: from the five Dec 9 yap reels (his finals vs drafts and my Round 2), the masterdoc update, and the first four kits.
 - 2026-12-12 v0.2: car talking heads (Dec 12): photo squares with pops, one gag word, any song folder.
 - 2026-12-12 v0.3: his car-reel re-edit: photos above the head, captions at one fixed height, tighter line heads, his song swaps.
+- 2026-12-12 v0.5: Babi's Collins re-edit: tight_edges at −42 dB, no breaths, bigger icons, header lower.
 - 2026-12-12 v0.4: Collins format (caps concept header + icons, small lowercase captions, back-to-back chest photos, piano bed).
