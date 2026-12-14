@@ -168,6 +168,28 @@ reel (instagram.com/reel/Df0X9jotRrr, 34 s, 4.9M views) and built with `fp build
     (a crowd for "in a crowd it stops feeling like your job", a thermometer for "slightly less cold"), not a new photo on every
     noun. ~2 s switching was too fast. Still from the first word, no gaps.
   - **A redo keeps the same file AND project names** (e.g. "Dec 13 Conformity V2") so he can Replace in Final Cut.
+  - **His finished MAIN versions (export Dec 13 19:22, `XML/Babi final/Dec 13 Collins MAIN (Babi).fcpxml`), measured against my V2s.
+    "You still had too many photos in some of them, and there were still dead silences."**
+    - **Cuts:** 1.4-1.9 s shorter per reel. He cut what my -42 dB edges can't hear: a leading filler ("Well," before "this is called
+      the illusion", "well" before "and that group"), a doubled phrase at a line head ("so it seems like in these moments" twice,
+      Conformity), a 1.35 s false start before "had students" (Bystander), and pauses inside a line down to 0.2-0.27 s (Peak End split
+      twice). Outs land ON the last word's decay (still -20..-30 dB), 0.07-0.17 s before my -42 dB out. Rule: read the head of every
+      piece's own transcript for fillers/doubles, use `min_pause` 0.25 for Collins reels, never leave a tail past the word.
+    - **Photos follow the content, not a count:** 14 in 36 s (Bystander, was 13), 12 in 50 s (Conformity, was 13), 19 in 51 s
+      (Transparency, was 16), 14 in 47 s (Peak End, was 17). Fast through the hook's everyday example (group chat 1.3 s → clock 3.0 →
+      texting 3.7 → hands 5.3) and long holds on the study (seizure 6 s, Asch lines card 6 s, 3-in-4 card 8 s, whisper 5.8 s).
+    - **The hook (his finals, and the reference reel he described): everything pops in one after another, hard cuts, no animation.**
+      Caption at 0.00 → icons at 2/4/6 frames (Bystander 5/9/13) → caps header at 8-12 frames (0.27-0.40 s) → first chest photo at
+      0.57-0.9 s (Bystander 1.33). Header + icons hold to ~5-6.7 s, past the first or second photo. Positions and sizes: untouched.
+    - Songs: Bystander → Loser (Tame Impala instr.) -9 dB; Peak End → In This Shirt 4 -16 dB; the other two kept.
+  - **Trial versions of these (Dec 13, `XML/Dec 13 Collins TRIALS.fcpxml`, Bystander + Conformity):** built on HIS MAIN cut (never
+    re-cut), all-new photos with about half Gen Z memes he asked for (Waiting Skeleton for "ignored for hours", This Is Fine for "way
+    fewer went to help", Spider-Man pointing for "diffusion of responsibility", Kermit tea for "stops feeling like your job", Monkey
+    Puppet for "nobody's job"; Drake for "disagree one-on-one / nod along in a group", Is This A Pigeon for "doubt our own eyes",
+    Charlie conspiracy board for "secretly working with him", Hide the Pain Harold for "feels worse to disagree", Epic Handshake for
+    "one more person… the right answer"). Templates from api.imgflip.com/get_memes, trimmed of their blank text space (Drake's right
+    column, white bars). Plus the trial-reels changes: header reworded, captions nudged, a different icon trio, a different song,
+    +6-8 frames at the end.
 
 ## Updating this skill
 Pull first (`git -C ~/.claude/babi-skills pull`). When he exports a finished yap: transcribe it (`fp.transcribe`, medium.en),
@@ -175,6 +197,7 @@ Pull first (`git -C ~/.claude/babi-skills pull`). When he exports a finished yap
 section (as-filmed ✅), add a changelog line, commit and push.
 
 ## Changelog
+- 2026-12-13 v0.9: his MAIN export vs my V2s: fillers/doubles at line heads, 0.25 s pauses, outs on the word; photos by content; the staggered hook; meme trials.
 - 2026-12-13 v0.8: dead air = stub + room tone (xml_deadair.py), one photo per idea ~3.3 s, same names on redo.
 - 2026-12-13 v0.7: Dec 13 psych reels: per-piece retake check, icons on 3 lanes, photos split at cuts, ~2x photos from the first word.
 - 2026-12-13 v0.6: Tony Is Coming: Collins captions are his default caption look; check unclear words on the raw clip.
