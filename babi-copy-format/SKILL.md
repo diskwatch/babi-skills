@@ -85,6 +85,7 @@ This lives in the same skills repo as the others. After the user reacts to a cop
 - New formats go in `FORMATS.md` (worked example + Babi's fixes) with one line in the list above.
 
 ## Changelog
+- 2026-12-15 v0.17: grad-year final: caption every person (size 64), render_grad.py renders his export, then schedule.
 - 2026-12-15 v0.16: grad-year V2 from Babi's re-cut: cards never on faces (Vision), freeze on the answer, hooks onset-snapped, names dropped.
 - 2026-12-15 v0.15: grad-year songs format (maria.wendt Dg9EDznxazo): Spotify card builder, hook finding, holds, song levels.
 - 2026-12-15 v0.15: chain game, what made the Smartest/Alli start win (about 10k views), plus V11-V14 from four new readers with rounds dropped.

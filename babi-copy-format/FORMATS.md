@@ -143,3 +143,9 @@ Reference: 71.7 s, 16:9, one lowercase Helvetica-style line over a quiet shot (0
 - 2026-11-14 v0.3: lessons from the ez.romo review — read the user's re-edit via Export XML, SFX frequency across all reels, fewer bigger SFX, captions timed from the cut's own render, caption width calibration.
 - 2026-11-14 v0.2: comedy vlog format from ez.romo (SFX classifier, speech-rate speed detection, FCPXML retime/zoom/title-position recipe). Applied to Evan Genia Run v3.
 - 2026-11-14 v0.1: from the Lake Ontario sunrise task (3 versions in Edits, sunrise on the 3.1 s drop, POV captions in Classic 22pt with a soft shadow).
+
+### Grad-year songs: final (Babi, 2026-12-15)
+- Babi re-cut V2 + Short V2 himself (export "Untitled XML"): V2 63.7 s, Short 34 s. He dropped Adam's "that's when I was born", dropped my borrowed question on his own clip, boosted his own "2022", and changed some song gains.
+- **Captions on EVERY person, not just the first:** "make the captions that you have in the regular one the same ones on both, just a little bit smaller". So: name call (if kept) / WHEN DID YOU (or WHAT YEAR DID YOU) / GRADUATE / HIGH SCHOOL? in white, then the year alone in pink until the freeze. Avenir Next Condensed Heavy **64** (was 78), Position 0 −216. Captions end at the freeze; there are none over the card. `scripts/grad_year/caption_export.py` patches his export, with word times from a per-piece whisper pass.
+- "Oh five" / "oh nine" are captioned as 2005 / 2009.
+- Rendered without Final Cut by `scripts/grad_year/render_grad.py`. It handles timeMap freezes, card stills, ref-clip compounds, titles and the fcp_hlg.cube LUT. Both came out at −17 LUFS. Scheduled straight to mio IG (his "I approve it already").
