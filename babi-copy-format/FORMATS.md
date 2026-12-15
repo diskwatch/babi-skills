@@ -105,6 +105,13 @@ Reference: 71.7 s, 16:9, one lowercase Helvetica-style line over a quiet shot (0
 - **After the answer, the camera usually swings away** (9 of 14 clips). Check a 5 fps strip after each answer. Play it live while the face is on screen, then freeze (FCPXML timeMap with a constant value). Short clips without a swing get slow-mo instead (60 fps source, down to 0.5x).
 - **Trailing answers:** "two thousand and... four" had a 0.6 s pause before "four". RMS decay stopped at "and", so check the answer word in the cut with medium.en.
 - **Babi in his own reel:** nobody asked him the question on camera, so his own "what year did you graduate high school?" from the Stu clip goes under his clip. His clip is about 20 dB quieter (-39 LUFS); flag it, don't raise it.
+- **Babi's V1 re-cut (2026-12-15), now the rules (V2 builder `scripts/grad_year/build_grad_year_v2.py`):**
+  - **Never cover a face with the card.** He moved Rick's card +23.18 / +27.84 FCP position units (**units = % of frame height**, 19.2 px each in 1080x1920), from the chest to beside the face. Use `shared/tools/face_boxes.swift` (Vision) on the freeze frame and put the card beside the face, then above, then on the chest.
+  - **Drop the name call** where possible ("Andrew, when did you..." → "when did you..."). Drop filler ("Hold on. What year is it?").
+  - **Freeze right away:** the song, the card and a freeze frame all start the instant the answer ends. No live footage under the song. The freeze frame is the smile just after the answer (+0.17 to +0.57 s).
+  - **Hook = sung onset of the hook word − ~0.1 s, skipping pickups.** His moves: Gold Digger 4.95→5.74, Shake It Off 40.7→42.01 ("players", not "Cause the"), Hey Ya 52.95→55.64, I Want It That Way 47.9→48.31. Each sat 0.08–0.13 s before a librosa onset. Snap with onset detection, and end on a beat at **1.7–2.2 s** (his: 1.67, 1.67, 1.87, 2.03, 2.2).
+  - Answer onset: search 0.4 s back from whisper's word (bounded by the question end). 0.15 s clipped "twenty" in Jess's "2012".
+  - Short versions: 7 people (~38 s), Stu last, the first person gets the captions.
 - Builder: `scripts/grad_year/build_grad_year.py` + `make_cards.py` (per-person PNG card at 1080x1920, `--preview` renders a timing check).
 
 ## Lessons from copying ez.romo (v3 → v4 review)
