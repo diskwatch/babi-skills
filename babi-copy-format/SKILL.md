@@ -84,6 +84,7 @@ This lives in the same skills repo as the others. After the user reacts to a cop
 - New formats go in `FORMATS.md` (worked example + Babi's fixes) with one line in the list above.
 
 ## Changelog
+- 2026-12-15 v0.15: chain game, what made the Smartest/Alli start win (about 10k views), plus V11-V14 from four new readers with rounds dropped.
 - 2026-12-07 v0.14: quiet beds count as songs: read the reel's audio line, match the song in the gaps, copy the bed/voice ratio (Calm Your Boss Pt2, membershipio DgNpU3OuSvV).
 - 2026-11-25 v0.13: camera-roll montage format (Otis Redding reel), laughter + Vision clip catalog.
 - 2026-11-23 v0.12: shake hands trial-reel variants V3–V10 from Babi's V2 (his V2 changes read from the DB, later-start + fast-cut recipe, multi-project fcpxml, Locate… import).
