@@ -76,6 +76,7 @@ Read the matching section of `FORMATS.md` before copying a similar reel. Each on
 - **Mashed-up guest testimonials (Immersion Day):** alternate guests per line, B-roll of the people presenting, bleep and blur company names.
 - **Camera-roll montage (Otis Redding):** one lowercase line, a hard cut on the drop, montage cut on the song's phrases.
 - **Walk-and-talk small captions (Laurier, 2026-11-27):** lives in babi-storytelling.
+- **Grad-year songs ("what year did you graduate high school?"):** answer → that year's hook + Spotify card, freeze when the camera swings away, captions on the first person only.
 - **Rude line → "why it works" skit (Calm Your Boss, 2026-12-07):** a mid-frame IG text-box header on the intro only, small white captions, a quiet song bed.
 
 ## Updating this skill
@@ -84,6 +85,7 @@ This lives in the same skills repo as the others. After the user reacts to a cop
 - New formats go in `FORMATS.md` (worked example + Babi's fixes) with one line in the list above.
 
 ## Changelog
+- 2026-12-15 v0.15: grad-year songs format (maria.wendt Dg9EDznxazo): Spotify card builder, hook finding, holds, song levels.
 - 2026-12-15 v0.15: chain game, what made the Smartest/Alli start win (about 10k views), plus V11-V14 from four new readers with rounds dropped.
 - 2026-12-07 v0.14: quiet beds count as songs: read the reel's audio line, match the song in the gaps, copy the bed/voice ratio (Calm Your Boss Pt2, membershipio DgNpU3OuSvV).
 - 2026-11-25 v0.13: camera-roll montage format (Otis Redding reel), laughter + Vision clip catalog.
