@@ -77,6 +77,7 @@ Read the matching section of `FORMATS.md` before copying a similar reel. Each on
 - **Camera-roll montage (Otis Redding):** one lowercase line, a hard cut on the drop, montage cut on the song's phrases.
 - **Walk-and-talk small captions (Laurier, 2026-11-27):** lives in babi-storytelling.
 - **Grad-year songs ("what year did you graduate high school?"):** answer → that year's hook + Spotify card, freeze when the camera swings away, captions on the first person only.
+- **Crash-into-camera trend ("how my coworkers be moving", 2026-12-16):** use the ref's original audio at 0 dB as the whole soundtrack, cut each gag's impact onto its hits, same length as the ref, header off before the last gags.
 - **Rude line → "why it works" skit (Calm Your Boss, 2026-12-07):** a mid-frame IG text-box header on the intro only, small white captions, a quiet song bed.
 
 ## Updating this skill
@@ -85,6 +86,7 @@ This lives in the same skills repo as the others. After the user reacts to a cop
 - New formats go in `FORMATS.md` (worked example + Babi's fixes) with one line in the list above.
 
 ## Changelog
+- 2026-12-16 v0.18: coworkers-moving trend, from Babi's re-cut: ref audio as the soundtrack (0 dB), cuts on its hits, glass-door gag cut, 1.6 s flashbang, header off at 14 s.
 - 2026-12-15 v0.17: grad-year final: caption every person (size 64), render_grad.py renders his export, then schedule.
 - 2026-12-15 v0.16: grad-year V2 from Babi's re-cut: cards never on faces (Vision), freeze on the answer, hooks onset-snapped, names dropped.
 - 2026-12-15 v0.15: grad-year songs format (maria.wendt Dg9EDznxazo): Spotify card builder, hook finding, holds, song levels.

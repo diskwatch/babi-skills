@@ -114,6 +114,17 @@ Reference: 71.7 s, 16:9, one lowercase Helvetica-style line over a quiet shot (0
   - Short versions: 7 people (~38 s), Stu last, the first person gets the captions.
 - Builder: `scripts/grad_year/build_grad_year.py` + `make_cards.py` (per-person PNG card at 1080x1920, `--preview` renders a timing check).
 
+## Crash-into-camera trend ("How my coworkers be moving at the office", ref @jordanreviewsittt DfpbjXZoS0W, 2026-12-16)
+Format: 6 quick office gags where a coworker crashes into the phone (backpack swing, laptop over face, door slam, couch pillow, kitchen lunge, desk-chair crash), each ending on a black frame, a white flashbang, or a meme (SON broken heart, fire explosion). One header the whole way. Footage is `Media/OFFICE/Dec 16 Coworkers Moving` (55 takes, notes say where each hit is). Babi's export is `Exports/TRIALS DEC 15 - 17/how coworkers be moving trials/Dec 16 Coworkers Moving V1.mp4`.
+
+**What Babi changed in my V1 (read from the project DB plus the export):**
+- **Sound = the reference reel's own audio, the whole track at 0 dB from 0 s.** "Original audio" trends are the sound. His export matches `SFX/From reference (has song under it)/R0 full reference audio.wav` sample for sample (corr 1.00, gain 0.0 dB) except at 14–15 s. My guide track was at −96 dB and he turned it up. He removed or disabled my meme SFX pack (punch, sad violin, bruh, explosion deleted; flashbang, door slam, man screaming disabled). He kept only an Oof/Bonk where his gag differs from the ref's (kitchen hit, about 14 s). Camera audio is off.
+- **So the cuts are timed to the ref's hits, not to my own hit marks.** His times: backpack 0–1.87 (hit and black on the ref's 1.55–1.73 hit), white flashbang 1.87–3.47 (**1.6 s**; mine was 1.0), laptop 3.47–5.57 (2.1 s: he starts earlier so the walk-up past the white divider shows), SON meme 5.57–6.80 (1.23 s), door 6.80–11.23 (4.43 s, incl. camera falling), couch 11.23–12.97, **camera-tumble 12.97–13.77** (IMG_4059 3.67–4.47, ends in black), kitchen 13.77–15.27, desk POV 15.27–19.57, fire meme 19.57–20.33. Total **20.33 s = the ref's length**.
+- **Cut the glass-door face-smush gag (IMG_4051).** In its place is a 0.8 s thrown-camera tumble after the couch pillow hit, so the couch gag lands on the ref's "couch tackle scream + skid".
+- **The header goes off at 14.0 s**, when the kitchen gag starts, not for the whole reel. It sits about 50 px lower (text 365–477 px; mine was 312–428) and is about 5% smaller.
+
+**Next time for an "original audio" trend:** lay the ref audio at 0 dB as the soundtrack first. Read its hit times (the `R1…R7` rips). Then cut each gag so its impact frame lands on that hit, and make the reel exactly as long as the ref. Add SFX only where a gag has no matching hit in the ref audio.
+
 ## Lessons from copying ez.romo (v3 → v4 review)
 - **Read the user's re-edit before rebuilding.** Use File › Export XML on their project; FCP 12.x writes a `.fcpxmld` bundle, so read `<name>.fcpxmld/Info.fcpxml`. Diff the spine (clips, start, duration, `timeMap preservesPitch`) and the connected SFX against what you built. Here the export showed the user had turned pitch off on all 7 retimed clips, which is more than they mentioned.
 - **Build an SFX frequency table across ALL of the creator's reels** (24 for ez.romo), not one. Counts: frog opener 3, duck/goose 5, slap 5, fly buzz 5, boom 3, door/whoosh 6, sheep 2, gong 2, choir 1, foghorn 1. Air horns came almost entirely from one reel, and the user cut them, so weight by how many reels use a sound, not by total hits.
