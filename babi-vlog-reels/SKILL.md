@@ -91,6 +91,25 @@ Babi's "Nov 22 Tony Pulled through fun edit V1" (52.3 s, Burna Boy "Bigger") did
 - **Last-take rule has an exception:** the intro said three times (street IMG_2319, street 2322, elevator 2324) -> Babi chose the EARLIER street take. Prefer the take whose location fits the story order (street before the building), not just the last one.
 - Quiet off-mic lines get no whisper words on the cut: set `caption_text: true` and the line's reviewed `text` so they still get captions.
 
+## New versions of his best road-trip vlogs, from the raw footage (Dec 15 2026)
+Babi's brief: "choose the five best performing ones… two versions… maybe the same start that you know worked, but a whole different vlog", plus brand-new vlogs from footage that was never posted. Builders: `S26/XML/Dec 15 Road Trip Reels/_tools/` (`lib.py`, `make_day1.py`, `make_day4.py`, `make_bowen.py`, `make_hostel.py`, `make_vanisland.py`, `make_horn.py`, `render.py`). Output: `Fall26/Exports/Trial Reels/Dec 15 Road Trip Reels/`. Footage map: `S26/Media/Vlogs/BC/ROAD-TRIP-CATALOG.md`.
+- **Why it works:** the Day 1 road trip (Aug 23, 463k views) was re-posted unchanged as a trial on Dec 15 ("best decision i made all year") and blew up again. Day 4 re-uploads of his own phone edit got 50k (Sep 18) and 37k (Oct 1). The Nov 21 re-edits built from raw with a new structure got ~1.8k each. So keep **his proven start**: his hook take, his header wording, his route-map card (cropped from his phone edit, `frames/map_card.png`).
+- **Two versions per original:**
+  - **V2 = same hook, same arc, tighter, with unused moments.** E.g. Day 1: road rage ("he just overtook me and now he's going slower than I was"), "it's pouring, we need some Wendy's", the other beach line. Day 4: the cat, "Duncan bitched out, Jaden is driving the next six hours", "beer is cheaper in Alberta".
+  - **V3 = same start (his other take of the hook), a different vlog.** Day 1 = everything that went wrong (broken car, gas line, phone cracked, "we're late", "kind of a shitty site"). Day 4 = prairies turn into mountains + his "I'm not stopping posting" rant (IMG_1178). Hostel = the next morning running with two dorm strangers. Bowen = a 36 s fast version.
+- **New vlogs hide in the days he only posted once.** Sep 4 (Vancouver Island) had the engine-bay breakfast sandwiches, a whale at the campsite and asking the ferry crew to blow the horn; Sep 9 had a second horn ask. Neither was ever posted.
+- **His phone edits are in the AirDrops** (UUID / 32-hex names, no camera metadata, 60 fps). File them in `S26/Exports/Vlogs/BC Road Trip Phone Edits/` and match them to posts by transcript; they show his structure and the map card.
+- **Don't use:** IMG_1107 (a slur at the end), IMG_1053 (politics).
+
+### Tooling lessons from that night
+- **whisper.cpp word times are off by 0.3–1 s** (large-v3-turbo, no DTW): a cut ended before "car" and a "Mama mia" from the wrong place slipped in. Use whisper.cpp (`whisper-server`, ~2× realtime on Metal) only to catalog; cut and caption from **faster-whisper small.en on the GPU** (`device="mps"`, `compute_type="float16"`, ~1× realtime), `fw.py`.
+- faster-whisper sometimes drops lines (crew speech, "Duncan bitched out…"): `lib.find` falls back to the catalog transcript and prints `(fallback timing…)`. Fix every fallback before rendering (use the accurate model's wording, e.g. "eight to seven", "all right" vs "alright").
+- **Stretched or soft first words get skipped** by `snapw` ("Alright, the time is" vanished; "It's" clipped). `lib.line` now never starts after the first word's RMS onset (noise floor +10 dB) − 0.1 s.
+- A `pad_end` past the clip's end crashed `tighten`: clamp to the clip length.
+- **ffconcat lists break on the apostrophe in "Babi's 2TB"**: keep render temp files on the Mac (`TMPDIR`), never on that drive.
+- With Google Drive syncing, the CPU was pegged (load ~250): libx264/libx265 took a minute per piece. **Encode with `hevc_videotoolbox` main10** (HLG tags kept): ~4 s per piece.
+- AirDrop filing: 1,005 of 1,426 files were already on the drive (same name + size, then `cmp`): delete those from Downloads, copy only the rest.
+
 ## Captions
 - **Ask** each time unless the user already said. For example, the cake surprise was "no captions".
 - **Vlog captions in Final Cut (Day 17 run, 2026-11-16):** the storytelling caption look (Basic Title, Helvetica Neue Bold, white, soft shadow, lowercase, no punctuation) but **one word per title**, "pretty small" = size 40, **every title the same size**, a little below the middle (Position `0 -165`, ≈ y 1235). Time them from the cut's own audio. Builder: `scripts/build_day17_example.py` (from-scratch FCPXML, mixed-fps iPhone clips, 30 fps Rec. 709 project). Babi kept them unchanged in his finish.
@@ -140,6 +159,7 @@ This lives in the same skills repo as the others (see babi-storytelling's "Updat
 3. Commit and push.
 
 ## Changelog
+- 2026-12-16: new versions of his best road-trip vlogs from raw (keep his proven start; V2 same arc + unused moments, V3 same start + different vlog), new vlogs from never-posted days, whisper.cpp vs faster-whisper timing, first-word onset guard, hevc_videotoolbox, apostrophe-safe temp dir.
 - 2026-12-02: Chad intro notes: no B-roll over talking clips, keep wrong-elevator moments, earlier take when its location fits the story order, caption_text for off-mic lines.
 - 2026-11-30: unscripted vlog rules from Babi's No More Run V2 notes (random B-roll of him running alone, stacked proof screenshots gone by 4 s, karaoke captions, uncut).
 - 2026-11-24: Babi's review of the Tony variants: no clips under 0.26 s (leftovers from flattened compound clips); builder asserts it.
