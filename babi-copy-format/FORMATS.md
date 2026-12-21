@@ -160,3 +160,15 @@ Format: 6 quick office gags where a coworker crashes into the phone (backpack sw
 - **Captions on EVERY person, not just the first:** "make the captions that you have in the regular one the same ones on both, just a little bit smaller". So: name call (if kept) / WHEN DID YOU (or WHAT YEAR DID YOU) / GRADUATE / HIGH SCHOOL? in white, then the year alone in pink until the freeze. Avenir Next Condensed Heavy **64** (was 78), Position 0 −216. Captions end at the freeze; there are none over the card. `scripts/grad_year/caption_export.py` patches his export, with word times from a per-piece whisper pass.
 - "Oh five" / "oh nine" are captioned as 2005 / 2009.
 - Rendered without Final Cut by `scripts/grad_year/render_grad.py`. It handles timeMap freezes, card stills, ref-clip compounds, titles and the fcp_hlg.cube LUT. Both came out at −17 LUFS. Scheduled straight to mio IG (his "I approve it already").
+
+
+## Day-in-the-life vlog, @jacksdayinthelife (worked example: Dec 19 Birthday 22K, 2026-12-21)
+Jack Nauseef's morning/day vlogs (DXPX3xYkVbc 25M, Dg5tsXFyzKD, Dgvx1gSSrn-, DgIMcYUxvHP): ~5.5 s "good morning" to-camera hook with a 2-line caption ("My Tuesday morning as a happy 25 year old", white, ~54 px, centre ~56%), getting-ready shots with **clock-time cards** ("6:38 am / Rev the engine", held for the whole activity), montage cut ~0.9 s, then a no-music message to camera. Song in all four: **Lil Uzi Vert - What You Saying** (`Songs/new/`), reel t = song t − 4.105 s; drop at reel 14.1 s, dips at ~28/42/56 s, music out ~60 s.
+- Time cards come from each clip's real time (file mtime / `com.apple.quicktime.creationdate`). Place names from GPS (`com.apple.quicktime.location.ISO6709`, altitude too): it showed the "stairs up" clip Babi remembered was really the stairs **down** (3:28 pm, 50 m below the summit) and found the real climb (IMG_4490).
+- **Babi's re-edit of my V1 (87.4 s -> 60.4 s), keep these:**
+  - **Cut the whole sit-down "why" speech** (24 s). End on the short finish-line talk at dusk instead (13 s: done, legs like jello, dinner).
+  - **Open with the getting-dressed bit as 0.25-0.9 s cuts** (8 cuts in 3.3 s), then his premise line, not the "22 years on this earth" take.
+  - **Explanation over a visual:** the friend's route explanation as a Magnetic Mask cut-out (scale 0.63, low) over a screen recording of the route map (scale 1.27), her audio +9 dB.
+  - **Punch-ins on a static wide shot:** statue clip zoomed 1.4x -> 2.6x -> 4x across three cuts.
+  - **Song flat at -15 dB** from song 6.89 s, not beat-synced to the drop; he deleted all my captions.
+- **His caption brief on top of that edit:** time card on every clip (time + what/where), the clock **rewinds** on the out-of-order map clip (2-frame titles 1:42 -> 1:05 + record scratch), hook = top header "POV: ..." + 3 recognisable places popping in on the dressing cuts (📍 + pop SFX `Songs/new/10 Pop sound effect…` at 16.915 s, -6 dB, scale 0.5->1.12->1 over 6 frames), labels like "Rejection" (failed high five), "Descent", "Done". Builder: `Fall26/Media/Vlogs/Dec 19 Birthday Vlog/XML/_tools/add_captions.py` (patches his export; everything else byte-identical).
