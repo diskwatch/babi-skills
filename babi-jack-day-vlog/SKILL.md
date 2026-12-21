@@ -33,6 +33,11 @@ Read `~/.claude/babi-skills/shared/SETTINGS.md` first, then babi-vlog-reels for 
 - **Start a card on the moment it names:** "Rejection" began on the shot before the runner passed; he wanted it on his "Nope" (1.8 s later), with no card for the gap.
 - **No card over the premise talk at first;** he then asked for "<departure time> / Start Half Marathon" across it (3.30-11.53 s). When he gives times like "3:09" or "11:16", they are **Final Cut timecode, seconds:frames** (3 s 9 f = 3.30 s), not clock times.
 
+## Never round-trip a project with a Magnetic Mask (Babi, Dec 21: "every time you change … just captions … the mask gets fucked. Don't touch it.")
+- Final Cut exports Magnetic Mask as a bare `<filter-video name="Magnetic Mask"/>`: **the mask itself is not in the XML.** Any Import › Replace of that project brings the mask back empty, however carefully the XML is patched. His final had 4 stacked Magnetic Mask filters (3 disabled) from redoing it.
+- Before patching his export, grep it for `Magnetic Mask` (or other analysis-based effects: Object Tracker, Cinematic). If present, **don't send a Replace XML.** Give him the values to set in Final Cut (or, if he asks, set them in his open project on screen), or put the new items in a separate XML he copies from.
+- His final time-card position: **`-2.29 172.2`** (above the chest, set on "1:42 pm / Start Half Marathon", to apply to every time card except the custom "Local route recommendation" at `-2.14 -37.2`). Speech captions stay at `-2.27 -222`.
+
 ## Speech captions (always, Babi Dec 21: "add really simple small … captions for what I'm saying. You forgot to do that.")
 - **Every spoken line gets a caption**, his and anyone else's he kept (Kat's route line). The time cards don't replace them.
 - **Style = his talking-reel default (Collins):** lowercase, no punctuation, ≤ 4 words / ~24 chars, Helvetica Neue **Bold 28**, white, soft shadow, no outline, no karaoke. One fixed height **under the time card**: Position `-2.27 -222` (time cards at `-2.27 -129.6`).
@@ -50,5 +55,6 @@ Read `~/.claude/babi-skills/shared/SETTINGS.md` first, then babi-vlog-reels for 
 - Workflow for each round of notes: he exports XML → copy it to `XML/Babi exports/` → patch → validate against `FCPXMLv1_15.dtd` (in the Final Cut app) → prove "only captions changed" → give the file:// link.
 
 ## Changelog
+- 2026-12-21 v0.3: Magnetic Mask doesn't survive XML import, so no Replace XML for such projects; his final time-card position.
 - 2026-12-21 v0.2: speech captions on every spoken line (Collins style, under the time cards), hand phrasing, split at cuts.
 - 2026-12-21 v0.1: from the Dec 19 Birthday 22K (Montreal): Jack's format, Babi's re-edit, his labels, caption positions, his pop.
