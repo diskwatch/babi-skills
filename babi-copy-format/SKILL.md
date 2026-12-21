@@ -78,7 +78,7 @@ Read the matching section of `FORMATS.md` before copying a similar reel. Each on
 - **Walk-and-talk small captions (Laurier, 2026-11-27):** lives in babi-storytelling.
 - **Grad-year songs ("what year did you graduate high school?"):** answer → that year's hook + Spotify card, freeze when the camera swings away, captions on the first person only.
 - **Crash-into-camera trend ("how my coworkers be moving", 2026-12-16):** use the ref's original audio at 0 dB as the whole soundtrack, cut each gag's impact onto its hits, same length as the ref, header off before the last gags.
-- **Day-in-the-life vlog (@jacksdayinthelife, 2026-12-21):** clock-time cards per clip, his song at −4.105 s, run on the drop; Babi's cut kept it ~60 s, dropped the speech, place pops + POV header as the hook.
+- **Day-in-the-life vlog (@jacksdayinthelife, 2026-12-21):** now its own skill, **babi-jack-day-vlog**. clock-time cards per clip, his song at −4.105 s, run on the drop; Babi's cut kept it ~60 s, dropped the speech, place pops + POV header as the hook.
 - **Rude line → "why it works" skit (Calm Your Boss, 2026-12-07):** a mid-frame IG text-box header on the intro only, small white captions, a quiet song bed.
 
 ## Updating this skill

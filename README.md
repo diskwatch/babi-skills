@@ -20,6 +20,7 @@ These are Claude Code skills for how Ariel ("Babi") edits video. Each one is bui
 | Funny bits out of long footage | babi-funny-moments |
 | Swapped-question vox pop | babi-misled-interviews |
 | Personal run / day / friend vlogs | babi-vlog-reels |
+| Day in the life with clock-time cards (Jack / @jacksdayinthelife style) | babi-jack-day-vlog (+ babi-vlog-reels) |
 | Funny vlog in Evan's style | babi-ezromo-style |
 | "Make it like this reel" | babi-copy-format, plus one of the above for taste |
 | Trial-reel variants of reels already made/posted | babi-trial-reels |
@@ -37,6 +38,7 @@ Field Producer (`~/Code/Claude Projects/field-producer`) runs shoots end to end 
 | `babi-misled-interviews` | Vox-pop sketch: ask coworkers one question, swap the interviewer audio for another ("favorite part of your job?"), mute the original until the answer, top question caption + one-word captions on his Final Cut export |
 | `babi-yap-reels` | Bitter-style yap reels: script rules from his filmed versions, the masterdoc (Apps Script edits), sentence-case header 0–7 s, photo squares vs full-screen own B-roll, one song; pre-built kits that turn a new talking head into a project with one command |
 | `babi-trial-reels` | Instagram trial variants of finished reels from his XML export: reworded header, caption nudge, a few frames longer/shorter, no music except walk-and-talk (new song); vlogs may also reorder/drop clips or swap B-roll |
+| `babi-jack-day-vlog` | Day-in-the-life vlogs like @jacksdayinthelife: real clock-time cards with funny labels on every clip, POV header + place pops with his pop sound, ~60 s, built on his own export (Final Cut) |
 | `babi-copy-format` | Copy a reference reel's format (beat drop, cut rhythm, caption style). Combine it with any of the above |
 
 **Shared by every skill:** `shared/SETTINGS.md` (Rec. 709, Instagram safe zone, caption geometry, editing Babi's own edit in place with Replace, Final Cut import gotchas) and `shared/tools/` (fcpxml_tools.py, sound_classify.swift).
