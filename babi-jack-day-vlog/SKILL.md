@@ -33,6 +33,12 @@ Read `~/.claude/babi-skills/shared/SETTINGS.md` first, then babi-vlog-reels for 
 - **Start a card on the moment it names:** "Rejection" began on the shot before the runner passed; he wanted it on his "Nope" (1.8 s later), with no card for the gap.
 - **No card over the premise talk at first;** he then asked for "<departure time> / Start Half Marathon" across it (3.30-11.53 s). When he gives times like "3:09" or "11:16", they are **Final Cut timecode, seconds:frames** (3 s 9 f = 3.30 s), not clock times.
 
+## Speech captions (always, Babi Dec 21: "add really simple small … captions for what I'm saying. You forgot to do that.")
+- **Every spoken line gets a caption**, his and anyone else's he kept (Kat's route line). The time cards don't replace them.
+- **Style = his talking-reel default (Collins):** lowercase, no punctuation, ≤ 4 words / ~24 chars, Helvetica Neue **Bold 28**, white, soft shadow, no outline, no karaoke. One fixed height **under the time card**: Position `-2.27 -222` (time cards at `-2.27 -129.6`).
+- **Write the phrasing by hand** (how he'd say it: "made it to the old port", "more than anticipated", "kind of messed up the route"); a greedy word-count splitter gave "than / anticipated kind / of messed up". Times come from `scripts/speech_words.py` (each spine clip's window of its own RAW medium.en transcript, mapped to project time, compound clips included).
+- **Each caption lives inside one clip:** a phrase crossing a cut is split into two titles with the same text; it never runs past the clip its last word is in (tails spilled onto the next shot). Leave out background strangers and dressing-room chatter; drop words a re-transcription can't confirm ("five").
+
 ## Sound
 - **Pops = his usual one:** `Sound FX/click and keyboard/Censor sound __ … Pop sound … .mp3`, source 0.997 s for 0.12 s. He set it to **−19.2 dB** on lane −1. Babi on the "10 Pop sound effect" mp3 I tried first: "They sound horrible. I've never used those before... Use what I've done before." Only SFX he has already used; check the skills' SFX lists before picking.
 - No pop on the header.
@@ -44,4 +50,5 @@ Read `~/.claude/babi-skills/shared/SETTINGS.md` first, then babi-vlog-reels for 
 - Workflow for each round of notes: he exports XML → copy it to `XML/Babi exports/` → patch → validate against `FCPXMLv1_15.dtd` (in the Final Cut app) → prove "only captions changed" → give the file:// link.
 
 ## Changelog
+- 2026-12-21 v0.2: speech captions on every spoken line (Collins style, under the time cards), hand phrasing, split at cuts.
 - 2026-12-21 v0.1: from the Dec 19 Birthday 22K (Montreal): Jack's format, Babi's re-edit, his labels, caption positions, his pop.
