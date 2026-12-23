@@ -57,6 +57,7 @@ Save it as `format-spec.json` next to the project's XML. Example fields: `{durat
 - Deliver a short table, one row per version: the intro, the shot on the drop, the ending and the caption.
 
 ## Always copy the SOUND too: find the song and the SFX (Babi, 2026-11-16)
+**For the song, use the babi-find-song skill** (Dec 23, 2026): it names the song, proves it and gives the start time. The notes below still apply to sound effects and levels.
 "That's why you watch the reference reel, find the song, and find the sound effects." Never report "no SFX" or keep a stand-in song without doing all of this:
 - **SFX: look for identical bursts at the cuts.** Take the RMS (10 ms) around every cut of the same kind. If the same shape repeats each time (here −17 dB for 90 ms on every AI cut, none on the cuts back), it's one SFX sample. The SoundAnalysis classifier misses short hits under music, so don't trust "nothing found" from it.
 - **Identify it by spectrum, not label:** average the 9 bursts (the music cancels out) and take band energies. 600–2400 Hz with nothing above 4.8 kHz means a tonal **pop**, not a whoosh, because a whoosh has highs. Then match onsets in the SFX library by band profile plus envelope (`scripts/find_ref_sfx.py`). Winner: `Songs/new/10 Pop sound effect for your video ✨ 4.mp3` at 16.93 s.
