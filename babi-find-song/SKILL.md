@@ -39,12 +39,13 @@ If the recognizer stays blocked, use the creator's usual songs as guesses: `pyth
 
 ## Reading the score
 
-| Score | Means |
+| Verdict | Means |
 |---|---|
-| 9 or more, CONFIRMED | It's the song. Real matches: 10 to 200 |
-| 7.5 to 9, CHECK | Not proof. Retry with the voice removed or the full song |
-| below 7.5 | Not this recording. Unrelated songs score 5 to 7 |
+| CONFIRMED | 14 or more, or 9 or more with two parts of the reel agreeing. It's the song |
+| CHECK | Not proof, even at 10. Run `${=M} pieces <no_vocals.wav> --in "Title"` |
+| no match | Not this recording. Unrelated songs usually score 5 to 7 |
 
+- **Settling a CHECK with `pieces`:** "song minus reel" stays the same = real. It jumps by whole loops (2.00 s, 4.00 s...) = real, a looped beat, so pick the start by ear. "Song" stays at one spot while the reel moves on = false (a fading song ending scored 10.8 this way).
 - "Song time at reel start" is where to start the song in the edit. If it says the music is cut or loops, later parts need their own offset. Trust it over the recognizer's time, because looped songs repeat.
 - "No match" on a preview covers only those 30 seconds. On the full song it still misses remixes, covers and other speeds (use `speed`).
 
@@ -54,7 +55,7 @@ One row per reel: link, song and artist, start time, proof (label or score), fil
 
 ## Most used songs on an account
 
-Pull the audio of the posted reels (3 at a time), run `match posted/*.* --quick --in "Babi NR Content/Songs" --json posted.json`, and count only scores of 9 or more. `--quick` checks one 12 s window; run the leftovers without it.
+Pull the audio of the posted reels (3 at a time), run `match posted/*.* --quick --in "Babi NR Content/Songs" --json posted.json`, and count only CONFIRMED ones. `--quick` checks one 12 s window; run the leftovers without it.
 
 ## Don't repeat these
 

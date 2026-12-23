@@ -6,11 +6,13 @@
   songmatch.py preview "<artist title>"... --reel <reel>...   screen Apple's free 30 s previews
               [--n 25] = songs per search, [--terms-file list.txt] = one search per line
   songmatch.py speed <reel> --in <song>              find a slowed or sped-up version
+  songmatch.py pieces <reel> --in <song>             show the match every 5 s, to settle a CHECK
   songmatch.py selftest                              hide a known song under noise and find it
 
 How: both sounds are spectrally whitened (loud speech stops dominating), then cross-correlated.
 The peak is reported in sigmas. Unrelated songs top out near 6-7.
-  CONFIRMED  >= 9        CHECK  7.5-9 (verify another way)        otherwise no match
+  CONFIRMED  >= 14, or >= 9 with two parts of the reel agreeing on the song time
+  CHECK      anything else >= 7.5: run `pieces`, it is NOT proof        otherwise no match
 """
 import argparse, hashlib, json, os, re, subprocess, sys, tempfile, time, urllib.parse
 import numpy as np
@@ -22,7 +24,7 @@ WIN = 12 * SR        # query window: longer = more sensitive, but a cut in the m
 N = 1 << 18          # FFT block
 STEP = N - WIN
 WORKERS = 3          # leave cores for Babi's renders
-HIT, MAYBE = 9.0, 7.5
+HIT, PAIR, MAYBE = 14.0, 9.0, 7.5
 CACHE = os.path.expanduser("~/.cache/babi-find-song")
 SFX = re.compile(r"sound ?(effect|fx)|\bsfx\b|whoosh|shutter|freesound|DJI_|risers?\b", re.I)
 AUDIO = (".mp3", ".m4a", ".wav", ".aif", ".aiff", ".flac", ".mp4", ".webm", ".opus", ".mov", ".m4v")
@@ -79,7 +81,7 @@ def queries(path, speeds, quick=False):
     return out
 
 def correlate(Q, songs):
-    """Q: list of (id, t0, seg). songs: iterable of (name, white). Returns {id: [(z, name, offset at reel start, cuts)]}.
+    """Q: list of (id, t0, seg). songs: iterable of (name, white). Returns {id: [(z, name, offset at reel start, cuts, two windows agree)]}.
     The offset comes from the EARLIEST window that hits, because editors cut the music mid-reel."""
     ids = [q[0] for q in Q]
     F = np.stack([np.conj(rfft(q[2] / (np.linalg.norm(q[2]) + 1e-9), N)) for q in Q]).astype(np.complex64)
@@ -100,10 +102,11 @@ def correlate(Q, songs):
                 if zz > w.get(q[1], (0,))[0]: w[q[1]] = (float(zz), (b + int(kk)) / SR - q[1])
     def pick(w):
         hits = [w[t] for t in sorted(w) if w[t][0] >= MAYBE] or [max(w.values())]
-        return max(v[0] for v in w.values()), hits[0][1], any(abs(h[1] - hits[0][1]) > .1 for h in hits)
+        return max(v[0] for v in w.values()), hits[0][1], any(abs(h[1] - hits[0][1]) > .1 for h in hits), \
+            any(abs(a[1] - b[1]) < .06 for i, a in enumerate(hits) for b in hits[:i])
     return {i: sorted(((*pick(w)[:1], n, *pick(w)[1:]) for n, w in d.items()), reverse=True) for i, d in best.items()}
 
-def verdict(z): return "CONFIRMED" if z >= HIT else "CHECK" if z >= MAYBE else "no match"
+def verdict(z, agree=False): return "CONFIRMED" if z >= HIT or (z >= PAIR and agree) else "CHECK" if z >= MAYBE else "no match"
 
 def match(reels, out=None, only=None, speeds=(1,), quick=False):
     idx = {p: v["key"] for p, v in read_index().items() if v["key"] and os.path.exists(p) and (not only or only in p)}
@@ -114,12 +117,12 @@ def match(reels, out=None, only=None, speeds=(1,), quick=False):
         Q = [((r, sp), t, w) for r in reels[a:a + B] for sp, t, w in queries(r, speeds, quick)]
         if not Q: continue
         for (r, sp), L in correlate(Q, songs()).items():
-            res.setdefault(r, []).extend((z, n, o, sp, cut) for z, n, o, cut in L[:4])
+            res.setdefault(r, []).extend((z, n, o, sp, cut, ag) for z, n, o, cut, ag in L[:4])
         for r in reels[a:a + B]:
             L = res[r] = sorted(res.get(r, []), reverse=True)[:4]
-            z, n, o, sp, cut = L[0] if L else (0, "too short or silent", 0, 1, False)
+            z, n, o, sp, cut, ag = L[0] if L else (0, "too short or silent", 0, 1, False, False)
             extra = f"  song time at reel start {o:.2f}s" + (f"  speed x{sp}" if sp != 1 else "") + ("  (music is cut or loops later in the reel)" if cut else "") if z >= MAYBE else ""
-            print(f"{verdict(z):9} {z:5.1f}  {os.path.basename(r)}  ->  {os.path.basename(n)}{extra}", flush=True)
+            print(f"{verdict(z, ag):9} {z:5.1f}  {os.path.basename(r)}  ->  {os.path.basename(n)}{extra}", flush=True)
         if out: json.dump(res, open(out, "w"), ensure_ascii=False, indent=0)
     print(f"{len(reels)} reels x {len(idx)} songs in {time.time()-t0:.0f}s")
     return res
@@ -135,6 +138,15 @@ def speed(reel, only):
             for (r,), L in correlate(Q, s).items(): best = max(best, (L[0][0], float(r), L[0][2]))
         z, r, o = best
         print(f"{verdict(z):9} {z:5.1f}  {os.path.basename(p)}  at {r * 100:.1f}% speed, song time at reel start {o - t0 * r:.1f}s", flush=True)
+
+def pieces(reel, only):
+    """A real match keeps one song time (or jumps by whole loops). A false one points at the same spot in the song each time."""
+    w = white(load(reel, 180)); L = 9 * SR
+    for p, v in read_index().items():
+        if not v["key"] or only not in p: continue
+        print(os.path.basename(p)); s = [("s", np.load(f"{CACHE}/{v['key']}.npy"))]
+        Q = [(t, 0, w[t * SR:t * SR + L]) for t in range(0, max(1, (len(w) - L) // SR + 1), 5)]
+        for t, R in correlate(Q, s).items(): print(f"  reel {t:3}s  score {R[0][0]:5.1f}  song {R[0][2]:7.2f}s  song minus reel {R[0][2] - t:7.2f}s")
 
 def preview(terms, reels, n=5):
     """Apple's public search API gives official 30 s previews: no login, no bot check."""
@@ -174,12 +186,13 @@ def selftest():
 
 if __name__ == "__main__":
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    a.add_argument("cmd", choices=["index", "match", "preview", "speed", "selftest"]); a.add_argument("args", nargs="*")
+    a.add_argument("cmd", choices=["index", "match", "preview", "speed", "pieces", "selftest"]); a.add_argument("args", nargs="*")
     a.add_argument("--json"); a.add_argument("--in", dest="only"); a.add_argument("--quick", action="store_true")
     a.add_argument("--reel", nargs="+", default=[]); a.add_argument("--n", type=int, default=5)
     a.add_argument("--terms-file"); o = a.parse_intermixed_args()
     if o.cmd == "index": index(o.args)
     elif o.cmd == "match": match(o.args, o.json, o.only, (1,), o.quick)
+    elif o.cmd == "pieces": pieces(o.args[0], o.only or sys.exit("add --in <part of the song's path>"))
     elif o.cmd == "speed": speed(o.args[0], o.only or sys.exit("add --in <part of the song's path>"))
     elif o.cmd == "preview": preview(o.args + ([l.strip() for l in open(o.terms_file) if l.strip()] if o.terms_file else []), o.reel, o.n)
     else: selftest()
