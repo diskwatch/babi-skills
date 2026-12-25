@@ -121,6 +121,12 @@ Babi on San Francisco V1: "I definitely love it", but "the start is just pretty 
 - Builder: `scripts/calm-cine/` (`eng.py` = clips, mp4s, one FCPXML with a project per version). 1.7 min per edit on this Mac; two clip encodes at once, more pushed the load past 100.
 - Verdict on V2 and on the Waterloo and Yosemite edits: pending.
 
+### Voice line stacks and the film look (Dec 25 2026; Babi's verdict on the builds pending)
+- **Give Babi way more voice lines, not three or four.** "Put them all on top of each other… click on each one, press V, listen, next." One enabled pick, every other line on its own lane with `enabled="0"` (28 lines San Francisco, 23 Waterloo). End-align them all 1 s before the drop, so any pick lands right. The song is cut at the drop (`split()`), so trimming the opening can't move the hit.
+- **Where the lines come from:** old reels, exports and voice memos on the drives. Isolate the voice (demucs), tighten pauses, then re-transcribe every cut line; about 10 of 45 had a clipped or stray word at an edge.
+- **Film look** (`film.py`, `F *` LUTs): lifted blacks, held-back whites, warm highlights, teal shadows, plus soft glow around lights, a light vignette and grain 14. Check hoodie slogans and signs on the frame sheet.
+- Specs: `stack.py` (stacks), `long.py` (2:23, own lines as narration, music ducked), `night.py` (45 s, no talking).
+
 ## Captions
 - **Ask** each time unless the user already said. For example, the cake surprise was "no captions".
 - **Vlog captions in Final Cut (Day 17 run, 2026-11-16):** the storytelling caption look (Basic Title, Helvetica Neue Bold, white, soft shadow, lowercase, no punctuation) but **one word per title**, "pretty small" = size 40, **every title the same size**, a little below the middle (Position `0 -165`, ≈ y 1235). Time them from the cut's own audio. Builder: `scripts/build_day17_example.py` (from-scratch FCPXML, mixed-fps iPhone clips, 30 fps Rec. 709 project). Babi kept them unchanged in his finish.
@@ -170,6 +176,7 @@ This lives in the same skills repo as the others (see babi-storytelling's "Updat
 3. Commit and push.
 
 ## Changelog
+- 2026-12-25: stacked disabled voice lines on one timeline, song locked at the drop, film look, long narrated edit.
 - 2026-12-24: calm cinematic edits from old FX30 footage (Babi loves landmark on the drop + himself with it at the end; line over a driving shot as the opening); calm-cine builder.
 - 2026-12-16: new versions of his best road-trip vlogs from raw (keep his proven start; V2 same arc + unused moments, V3 same start + different vlog), new vlogs from never-posted days, whisper.cpp vs faster-whisper timing, first-word onset guard, hevc_videotoolbox, apostrophe-safe temp dir.
 - 2026-12-02: Chad intro notes: no B-roll over talking clips, keep wrong-elevator moments, earlier take when its location fits the story order, caption_text for off-mic lines.
