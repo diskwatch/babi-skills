@@ -110,6 +110,17 @@ Babi's brief: "choose the five best performing ones… two versions… maybe the
 - With Google Drive syncing, the CPU was pegged (load ~250): libx264/libx265 took a minute per piece. **Encode with `hevc_videotoolbox` main10** (HLG tags kept): ~4 s per piece.
 - AirDrop filing: 1,005 of 1,426 files were already on the drive (same name + size, then `cmp`): delete those from Downloads, copy only the rest.
 
+## Calm cinematic edits from old FX30 footage (San Francisco, Waterloo, Yosemite, Dec 24 2026)
+Babi on San Francisco V1: "I definitely love it", but "the start is just pretty buns". Kept: the landmark (Golden Gate) lands exactly on the beat drop with the place name on it, and the last shot is Babi in front of that landmark.
+- **Never open on a mumbled camera-test clip.** Open on one long moving shot (driving through the tunnel towards the bridge) with an inspirational line Babi said in any older video laid over it, then drop. Offer several lines, one version each (V2A to V2D).
+- **Finding lines:** search the transcripts of posted reels. Take the voice from the export or yt-dlp, isolate it with demucs (`song-venv`), tighten pauses over 0.34 s, re-transcribe the cut.
+- **Shape:** 5 to 12 s intro at low music, hard cut on the drop, then 4-beat shots (about 1.7 to 2.1 s), landmark shot 6 beats, final shot 7 to 10 beats. 43 to 58 s. One song.
+- **The drop is the loudness jump, not the nearest beat:** measure 40 ms RMS. Cigarette Daydreams tracks a beat at 12.59 but hits at 12.79; I'm God (slowed) hits at 29.87; Show Me How (slowed) 28.33.
+- **Colour:** untagged FX30 clips are full-range S-Log3: state `in_range=pc:in_color_matrix=bt709`, separate LUTs for day, dusk, snow and night (`mk.py`). Clips tagged bt709 only get a soft curve.
+- **Look at 10 frames per clip first** (`strip.py`); the whole-clip thumbnails hide camera shake.
+- Builder: `scripts/calm-cine/` (`eng.py` = clips, mp4s, one FCPXML with a project per version). 1.7 min per edit on this Mac; two clip encodes at once, more pushed the load past 100.
+- Verdict on V2 and on the Waterloo and Yosemite edits: pending.
+
 ## Captions
 - **Ask** each time unless the user already said. For example, the cake surprise was "no captions".
 - **Vlog captions in Final Cut (Day 17 run, 2026-11-16):** the storytelling caption look (Basic Title, Helvetica Neue Bold, white, soft shadow, lowercase, no punctuation) but **one word per title**, "pretty small" = size 40, **every title the same size**, a little below the middle (Position `0 -165`, ≈ y 1235). Time them from the cut's own audio. Builder: `scripts/build_day17_example.py` (from-scratch FCPXML, mixed-fps iPhone clips, 30 fps Rec. 709 project). Babi kept them unchanged in his finish.
@@ -159,6 +170,7 @@ This lives in the same skills repo as the others (see babi-storytelling's "Updat
 3. Commit and push.
 
 ## Changelog
+- 2026-12-24: calm cinematic edits from old FX30 footage (Babi loves landmark on the drop + himself with it at the end; line over a driving shot as the opening); calm-cine builder.
 - 2026-12-16: new versions of his best road-trip vlogs from raw (keep his proven start; V2 same arc + unused moments, V3 same start + different vlog), new vlogs from never-posted days, whisper.cpp vs faster-whisper timing, first-word onset guard, hevc_videotoolbox, apostrophe-safe temp dir.
 - 2026-12-02: Chad intro notes: no B-roll over talking clips, keep wrong-elevator moments, earlier take when its location fits the story order, caption_text for off-mic lines.
 - 2026-11-30: unscripted vlog rules from Babi's No More Run V2 notes (random B-roll of him running alone, stacked proof screenshots gone by 4 s, karaoke captions, uncut).
