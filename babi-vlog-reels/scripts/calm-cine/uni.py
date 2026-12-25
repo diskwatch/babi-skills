@@ -23,6 +23,6 @@ clips(S,D,'UNI');V=[];CS=('Helvetica Neue',52,0,-440)
 for i,(nm,caps) in enumerate([('with voiceover space',[('i was reorganizing my files',1.0,2.9),('and i found some beautiful clips',2.9,5.1),('from my old university',5.1,7.0),('that i never posted',7.0,8.8),('so here they are',9.8,11.5)]),('no voiceover',[('clips from university i never posted',.5,5.2)])]):
     L=[(S[ix[(c,t)]],0,n) for c,t,n in A[i]+M[i]];N=sum(n for _,_,n in L);TT=N/FPS;t0=sum(n for _,_,n in A[i])/FPS
     v=dict(id=f'uni{i}',name=f'{T} V1{"AB"[i]} - {nm}',shots=L,song=song(SRC,12.79-t0,TT+3,f'{D}Clips/UNI Song {"AB"[i]}.wav'),lines=[],vfade=1.2)
-    u=-9 if i==0 else -3;v['sk']=[(0,-60),(.4,u),(t0-.6,u),(t0-.05,-3),(TT-1.8,-3),(TT,-60)];v['titles']=[c+CS for c in caps]+[('WATERLOO',t0,t0+M[i][0][2]/FPS,'Herculanum',130,130,340)];V.append(v)
+    u=-12 if i==0 else -6.5;v['sk']=[(0,-60),(.4,u),(t0-.6,u),(t0-.05,-6.5),(TT-1.8,-6.5),(TT,-60)];v['titles']=[c+CS for c in caps]+[('WATERLOO',t0,t0+M[i][0][2]/FPS,'Herculanum',130,130,340)];V.append(v)
 for v in V: render(v,XD)
 xml(f'{T} V1',V,D,S)
