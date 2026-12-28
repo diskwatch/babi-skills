@@ -45,6 +45,7 @@ to camera: "I was just telling them about this tool… you put in your URL and i
 - Domains are spelled out in captions: "grademysalespage.com" (fp PROPER map), yellow.
 
 ## Captions (default for these reels; still confirm with the user)
+> Run-club promos use small plain captions instead (Babi, 2026-12-27). See "Run-club promo with a friend".
 - One word at a time, **Avenir Next Heavy, all caps**, white with a black outline and a soft shadow, just below centre.
 - **Numbers and key words in yellow.**
 - No punctuation.
@@ -100,7 +101,17 @@ This lives in the same skills repo as the others (see babi-storytelling's "Updat
 - **End on the behind-the-scenes reveal that pays off the hook.** "If this room looks trippy…" now ends on a phone filming him in front of the screens ("Is that me shooting the video?"), 21 s → 31 s.
 - Song: Walking On A Dream (his usual promo song) at −17 dB stayed.
 
+## Run-club promo with a friend (Dec 27 Golden Run Promo, Babi's own re-edit, 2026-12-27)
+Claude's V1 was 24.2 s; Babi's export is 22.7 s. Read this before the next run-club promo.
+- **Captions: small and normal, one word at a time.** On the big Avenir Next Heavy caps with yellow words: "These look so AI… one at a time but way smaller and just like a normal font." Use Helvetica Neue Bold 28, white, lowercase, soft shadow, no outline, no yellow (the vlog speech captions Babi had just approved). This replaces the caps style for run-club promos; confirm before using caps on other promos.
+- **Wide shots stay wide.** Babi took the punch-ins off or down (1.3x to 1.2x, 1.6x to none) so both people stay in frame.
+- **Less B-roll:** 10 shots down to 6. Gone: the first pack shot at 1 s (their faces hold for 2 s first), two 0.43 s flashes (dog, santa hats) and Babi's own grin. Kept: the crowd, the pack, the hug, the thumbs up.
+- **Header is about this run:** "Oakville Run Club / Sunday, January 3rd!!" became "Oakville Run Club / last run of the year!", lower on screen.
+- **An unclear first word goes:** the quiet "this is" was cut, so the line starts on "only the start".
+- Swapping captions inside Babi's own export: `build/patch_promo_caps.py` in the dec27-golden-run project (times from the cut's own audio, everything else proven unchanged).
+
 ## Changelog
+- 2026-12-27: run-club promo with a friend: small plain captions (big caps "look so AI"), wide shots stay wide, less B-roll, header about this run.
 - 2026-12-05: run-club promos: event+date header, no 720p B-roll, crowd over the place line, end on the BTS reveal.
 - 2026-12-04: speaker interviews: open on the intro clip, name spelling from the speaker wall, no song.
 - 2026-12-03: collab ticket reel lessons (context words stay, zoom-in hook, clean-audio take + price on screen, stage photos, captions from cut audio).
