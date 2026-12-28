@@ -54,7 +54,18 @@ Read `~/.claude/babi-skills/shared/SETTINGS.md` first, then babi-vlog-reels for 
 - `patch_positions.py`: copies one card's position to every later card and adds a card from a clip's start. Edit the names in it for the next reel.
 - Workflow for each round of notes: he exports XML → copy it to `XML/Babi exports/` → patch → validate against `FCPXMLv1_15.dtd` (in the Final Cut app) → prove "only captions changed" → give the file:// link.
 
+## Run-club day vlog (Dec 27 Golden Run "Best Of", Babi's re-edit, 2026-12-28: 51.1 s -> 47.1 s)
+- **Opens on the proof, not on him talking:** 1.3 s wide of the whole crowd warming up with "POV: Hosting the biggest / run club in Oakville" (size 30, `-3 258`). He dropped my "goooood morning" clip and the "what it's like to host…" header.
+- **He cut the whole outfit breakdown** ("what are you wearing", labels, pops) and the joke cards Stampede, Free therapy, Screensaver, "Run club, no run".
+- **Scenery and crowd shots get no card.** Three cuts of the same runners' path shot, two by the water, two of people standing: empty screen, song up at -1 dB. Cards only where something happens.
+- **Added a real message in the middle:** "go and say hi to a stranger today, go make someone's day better" (3.3 s, the longest shot before the ending).
+- **Ending = a fresh selfie thank-you filmed the next day** (9.6 s), song down to -21 dB under it. He swapped the song for a Christmas one (Happy Xmas).
+- **Labels, mine -> his:** "Losing it" -> "Losing my mind", then a callback "Losing my mind part 2"; "On a Sunday??" -> "On a Sunday morning"; "Legend" -> "Tony, my GOAT"; "Met Molly" -> "Meet dog"; "New friend" -> "Finally met Jaber"; "Shots" -> "Post run, Panchita Cafe". Plus "Fire me up", "Don't take yourself too seriously", "Go make a difference". First person, warm, names people; one card can run over 2-3 cuts of the same moment ("Hugging").
+- **Heights: he asked for both a little higher.** Time cards `0 -129.6` -> `0 -95`, speech captions `0 -298`/`0 -222` -> one height, `0 -210`. On a close-up selfie the card goes above the head (`0 340` to `0 395`), never on the face. (Built by Claude, his verdict pending.)
+- Clear his 1-2 frame leftover titles when patching his export.
+
 ## Changelog
+- 2026-12-28 v0.4: run-club day vlog from Babi's Dec 27 Best Of re-edit (crowd-first opening, no cards on scenery, his labels, higher captions).
 - 2026-12-21 v0.3: Magnetic Mask doesn't survive XML import, so no Replace XML for such projects; his final time-card position.
 - 2026-12-21 v0.2: speech captions on every spoken line (Collins style, under the time cards), hand phrasing, split at cuts.
 - 2026-12-21 v0.1: from the Dec 19 Birthday 22K (Montreal): Jack's format, Babi's re-edit, his labels, caption positions, his pop.
